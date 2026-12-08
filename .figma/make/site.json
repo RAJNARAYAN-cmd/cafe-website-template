@@ -1,0 +1,10 @@
+{
+  "description": "Explore a food and café website with existing pages, navigation, and interactions, comfortably sized for desktop, tablet, and mobile screens.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,2348 @@
+<canvas id="0:1" name="Start Here" x="0" y="0" width="0" height="0">
+  <frame id="4:20" name="Start here — Gather &amp; Grain" x="0" y="0" width="1200" height="2757">
+    <frame id="4:21" name="Template cover" x="0" y="0" width="1200" height="545">
+      <frame id="4:22" name="Edition line" x="64" y="64" width="1072" height="27">
+        <text id="4:23" name="GATHER &amp; GRAIN" x="0" y="0" width="524" height="27" />
+        <text id="4:24" name="WEBSITE TEMPLATE  /  01" x="548" y="0" width="524" height="18" />
+      </frame>
+      <text id="4:25" name="A good place
+to make it yours." x="64" y="127" width="1072" height="174" />
+      <text id="4:26" name="A warm, flexible foundation for food, coffee " x="64" y="337" width="1072" height="64" />
+      <frame id="4:27" name="Template features" x="64" y="437" width="1072" height="44">
+        <frame id="4:28" name="Desktop + mobile" x="0" y="0" width="135" height="44">
+          <text id="4:29" name="Desktop + mobile" x="12" y="12" width="111" height="20" />
+        </frame>
+        <frame id="4:30" name="Reusable components" x="147" y="0" width="167" height="44">
+          <text id="4:31" name="Reusable components" x="12" y="12" width="143" height="20" />
+        </frame>
+        <frame id="4:32" name="Editable styles" x="326" y="0" width="119" height="44">
+          <text id="4:33" name="Editable styles" x="12" y="12" width="95" height="20" />
+        </frame>
+        <frame id="4:34" name="Original sample brand" x="457" y="0" width="165" height="44">
+          <text id="4:35" name="Original sample brand" x="12" y="12" width="141" height="20" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="4:36" name="A home for your next food brand" x="0" y="545" width="1200" height="197">
+      <frame id="4:37" name="Section heading" x="64" y="40" width="1072" height="39">
+        <text id="4:38" name="01" x="0" y="9.5" width="56" height="20" />
+        <text id="4:39" name="A home for your next food brand" x="80" y="0" width="992" height="39" />
+      </frame>
+      <text id="4:40" name="Gather &amp; Grain is an original placeholder ide" x="64" y="103" width="1072" height="54" />
+    </frame>
+    <frame id="4:41" name="Find your way around" x="0" y="742" width="1200" height="574">
+      <frame id="4:42" name="Section heading" x="64" y="40" width="1072" height="39">
+        <text id="4:43" name="02" x="0" y="9.5" width="56" height="20" />
+        <text id="4:44" name="Find your way around" x="80" y="0" width="992" height="39" />
+      </frame>
+      <frame id="4:45" name="Start Here" x="64" y="103" width="1072" height="67">
+        <text id="4:46" name="01" x="20" y="20" width="40" height="21" />
+        <text id="4:47" name="Start Here" x="84" y="20" width="270" height="27" />
+        <text id="4:48" name="Template overview, setup and adaptation ideas" x="378" y="20" width="674" height="24" />
+      </frame>
+      <frame id="4:49" name="Design System" x="64" y="194" width="1072" height="67">
+        <text id="4:50" name="02" x="20" y="20" width="40" height="21" />
+        <text id="4:51" name="Design System" x="84" y="20" width="270" height="27" />
+        <text id="4:52" name="Palette, typography, grid, spacing and image " x="378" y="20" width="674" height="24" />
+      </frame>
+      <frame id="4:53" name="Components" x="64" y="285" width="1072" height="67">
+        <text id="4:54" name="03" x="20" y="20" width="40" height="21" />
+        <text id="4:55" name="Components" x="84" y="20" width="270" height="27" />
+        <text id="4:56" name="Reusable controls, cards and responsive patte" x="378" y="20" width="674" height="24" />
+      </frame>
+      <frame id="4:57" name="Desktop Homepage" x="64" y="376" width="1072" height="67">
+        <text id="4:58" name="04" x="20" y="20" width="40" height="21" />
+        <text id="4:59" name="Desktop Homepage" x="84" y="20" width="270" height="27" />
+        <text id="4:60" name="Full-length landing page at 1440 px" x="378" y="20" width="674" height="24" />
+      </frame>
+      <frame id="4:61" name="Mobile Homepage" x="64" y="467" width="1072" height="67">
+        <text id="4:62" name="05" x="20" y="20" width="40" height="21" />
+        <text id="4:63" name="Mobile Homepage" x="84" y="20" width="270" height="27" />
+        <text id="4:64" name="Purpose-built stacked layout at 390 px" x="378" y="20" width="674" height="24" />
+      </frame>
+    </frame>
+    <frame id="4:65" name="Make it yours in five simple moves" x="0" y="1316" width="1200" height="479">
+      <frame id="4:66" name="Section heading" x="64" y="40" width="1072" height="39">
+        <text id="4:67" name="03" x="0" y="9.5" width="56" height="20" />
+        <text id="4:68" name="Make it yours in five simple moves" x="80" y="0" width="992" height="39" />
+      </frame>
+      <frame id="4:69" name="01  Set the atmosphere" x="64" y="103" width="1072" height="48">
+        <text id="4:70" name="01  Set the atmosphere" x="0" y="0" width="310" height="27" />
+        <text id="4:71" name="Update the named Gather &amp; Grain color styles " x="334" y="0" width="738" height="48" />
+      </frame>
+      <frame id="4:72" name="02  Add your name" x="64" y="175" width="1072" height="48">
+        <text id="4:73" name="02  Add your name" x="0" y="0" width="310" height="27" />
+        <text id="4:74" name="Replace the editable text wordmark and adjust" x="334" y="0" width="738" height="48" />
+      </frame>
+      <frame id="4:75" name="03  Bring your menu" x="64" y="247" width="1072" height="48">
+        <text id="4:76" name="03  Bring your menu" x="0" y="0" width="310" height="27" />
+        <text id="4:77" name="Edit product instances: name, description, pr" x="334" y="0" width="738" height="48" />
+      </frame>
+      <frame id="4:78" name="04  Make it local" x="64" y="319" width="1072" height="48">
+        <text id="4:79" name="04  Make it local" x="0" y="0" width="310" height="27" />
+        <text id="4:80" name="Replace the sample address, hours, contact de" x="334" y="0" width="738" height="48" />
+      </frame>
+      <frame id="4:81" name="05  Ready for handoff" x="64" y="391" width="1072" height="48">
+        <text id="4:82" name="05  Ready for handoff" x="0" y="0" width="310" height="27" />
+        <text id="4:83" name="Review both breakpoints, replace example offe" x="334" y="0" width="738" height="48" />
+      </frame>
+    </frame>
+    <frame id="4:84" name="Four directions. One flexible structure." x="0" y="1795" width="1200" height="519">
+      <frame id="4:85" name="Section heading" x="64" y="40" width="1072" height="39">
+        <text id="4:86" name="04" x="0" y="9.5" width="56" height="20" />
+        <text id="4:87" name="Four directions. One flexible structure." x="80" y="0" width="992" height="39" />
+      </frame>
+      <frame id="4:88" name="Brand adaptation row" x="64" y="103" width="1072" height="176">
+        <frame id="4:89" name="Ice cream shop" x="0" y="0" width="524" height="176">
+          <text id="4:90" name="Ice cream shop" x="28" y="28" width="468" height="31" />
+          <text id="4:91" name="SAGE + LAVENDER" x="28" y="71" width="468" height="17" />
+          <text id="4:92" name="Swap in scoops, pints and sundaes. Use badges" x="28" y="100" width="468" height="48" />
+        </frame>
+        <frame id="4:93" name="Burger brand" x="548" y="0" width="524" height="176">
+          <text id="4:94" name="Burger brand" x="28" y="28" width="468" height="31" />
+          <text id="4:95" name="PEACH + CHARCOAL" x="28" y="71" width="468" height="17" />
+          <text id="4:96" name="Lead with signature stacks and combos. Use th" x="28" y="100" width="468" height="48" />
+        </frame>
+      </frame>
+      <frame id="4:97" name="Brand adaptation row" x="64" y="303" width="1072" height="176">
+        <frame id="4:98" name="Pizza kitchen" x="0" y="0" width="524" height="176">
+          <text id="4:99" name="Pizza kitchen" x="28" y="28" width="468" height="31" />
+          <text id="4:100" name="CREAM + FOREST" x="28" y="71" width="468" height="17" />
+          <text id="4:101" name="Feature slices, whole pies and sides. Use des" x="28" y="100" width="468" height="48" />
+        </frame>
+        <frame id="4:102" name="Independent café" x="548" y="0" width="524" height="176">
+          <text id="4:103" name="Independent café" x="28" y="28" width="468" height="31" />
+          <text id="4:104" name="SKY + DEEP NAVY" x="28" y="71" width="468" height="17" />
+          <text id="4:105" name="Mix coffee, bakery and brunch. Tell the maker" x="28" y="100" width="468" height="48" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="4:106" name="Responsive and handoff notes" x="0" y="2314" width="1200" height="354">
+      <frame id="4:107" name="Responsive foundations" x="64" y="64" width="524" height="226">
+        <text id="4:108" name="Built to bend,
+not just shrink." x="0" y="0" width="524" height="82" />
+        <text id="4:109" name="Desktop: 1440 px · 12 columns
+80 px margins ·" x="0" y="106" width="524" height="120" />
+      </frame>
+      <frame id="4:110" name="Practical notes" x="612" y="64" width="524" height="192">
+        <text id="4:111" name="Before publishing" x="0" y="0" width="524" height="24" />
+        <text id="4:112" name="• Swap images by replacing their editable fil" x="0" y="48" width="524" height="144" />
+      </frame>
+    </frame>
+    <frame id="4:113" name="Guide footer" x="0" y="2668" width="1200" height="89">
+      <text id="4:114" name="Gather &amp; Grain" x="32" y="32" width="556" height="25" />
+      <text id="4:115" name="A starting point for something good." x="612" y="32" width="556" height="20" />
+    </frame>
+  </frame>
+  <frame id="3:4" name="Desktop 1 — Home" x="2495" y="1192" width="1440" height="4342">
+    <instance id="6:3" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="6:15" name="Hero" x="0" y="96" width="1440" height="721">
+      <frame id="6:357" name="Hero split" x="80" y="64" width="1280" height="540">
+        <frame id="6:358" name="Hero message" x="0" y="67" width="556" height="406">
+          <text id="6:359" name="YOUR TABLE. YOUR PEOPLE." x="0" y="0" width="556" height="21" />
+          <text id="6:360" name="Good food.
+Better together." x="0" y="45" width="556" height="166" />
+          <text id="6:361" name="From your first coffee to that last " x="0" y="235" width="556" height="54" />
+          <frame id="6:362" name="Hero actions" x="0" y="313" width="349" height="48">
+            <instance id="6:363" name="Button" x="0" y="0" width="178" height="48" />
+            <instance id="6:365" name="Button" x="190" y="0" width="159" height="48" />
+          </frame>
+          <text id="6:367" name="Made fresh daily. Served with a warm" x="0" y="385" width="556" height="21" />
+        </frame>
+        <frame id="6:368" name="Gathering table photograph" x="620" y="0" width="660" height="540" />
+      </frame>
+      <frame id="6:369" name="Hero detail line" x="80" y="636" width="1280" height="21">
+        <text id="6:370" name="BURGERS  /  PIZZA  /  SCOOPS  /  COF" x="0" y="0" width="271" height="21" />
+        <text id="6:371" name="A little something for every kind of" x="1013" y="0" width="267" height="21" />
+      </frame>
+    </frame>
+    <frame id="6:16" name="Browse categories" x="0" y="817" width="1440" height="277">
+      <text id="6:372" name="What are you craving?" x="80" y="64" width="1280" height="41" />
+      <frame id="6:373" name="Category grid" x="80" y="137" width="1280" height="76">
+        <instance id="6:374" name="Category card" x="0" y="0" width="302" height="76" />
+        <instance id="6:377" name="Category card" x="326" y="0" width="302" height="76" />
+        <instance id="6:380" name="Category card" x="652" y="0" width="302" height="76" />
+        <instance id="6:383" name="Category card" x="978" y="0" width="302" height="76" />
+      </frame>
+    </frame>
+    <frame id="6:17" name="Featured menu" x="0" y="1094" width="1440" height="708">
+      <frame id="6:386" name="Menu heading row" x="80" y="16" width="1280" height="88">
+        <frame id="6:387" name="Menu introduction" x="0" y="0" width="507" height="88">
+          <text id="6:388" name="THE EVERYDAY FAVORITES" x="0" y="0" width="507" height="21" />
+          <text id="6:389" name="Made to make your day." x="0" y="33" width="507" height="55" />
+        </frame>
+        <instance id="6:390" name="Button" x="1121" y="20" width="159" height="48" />
+      </frame>
+      <frame id="6:392" name="Featured products" x="80" y="136" width="1280" height="439">
+        <instance id="6:393" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="6:404" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="6:415" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="6:426" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+      <text id="6:437" name="A little sweet. A little savory. Alw" x="80" y="607" width="1280" height="21" />
+    </frame>
+    <frame id="6:18" name="Seasonal special" x="0" y="1802" width="1440" height="488">
+      <frame id="6:438" name="Seasonal split" x="80" y="64" width="1280" height="360">
+        <frame id="6:439" name="Pistachio seasonal photograph" x="0" y="0" width="500" height="360" />
+        <frame id="6:440" name="Seasonal message" x="564" y="32.5" width="716" height="295">
+          <text id="6:441" name="SMALL BATCH. BIG SUMMER ENERGY." x="0" y="0" width="716" height="21" />
+          <text id="6:442" name="Your new pistachio obsession." x="0" y="45" width="716" height="55" />
+          <text id="6:443" name="Meet the season’s sweetest little ri" x="0" y="124" width="716" height="54" />
+          <instance id="6:444" name="Button" x="0" y="202" width="215" height="48" />
+          <text id="6:446" name="From $6.50 • Available for a limited" x="0" y="274" width="716" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:19" name="Find your neighborhood" x="0" y="2290" width="1440" height="673">
+      <frame id="6:744" name="Locator heading" x="80" y="80" width="1280" height="88">
+        <frame id="6:745" name="Locator introduction" x="0" y="0" width="651" height="88">
+          <text id="6:746" name="JUST AROUND THE CORNER" x="0" y="0" width="651" height="21" />
+          <text id="6:747" name="Find your neighborhood table." x="0" y="33" width="651" height="55" />
+        </frame>
+        <frame id="6:748" name="Location search" x="829" y="6" width="451" height="76">
+          <instance id="6:749" name="Field" x="0" y="0" width="330" height="76" />
+          <instance id="6:752" name="Button" x="342" y="14" width="109" height="48" />
+        </frame>
+      </frame>
+      <frame id="6:754" name="Map and store" x="80" y="200" width="1280" height="393">
+        <frame id="6:755" name="Illustrative neighborhood map" x="0" y="0" width="820" height="393">
+          <text id="6:756" name="EXPLORE BROOKSIDE" x="24" y="24" width="772" height="21" />
+          <frame id="6:757" name="Map streets" x="24" y="69" width="772" height="255">
+            <frame id="6:758" name="NORTH PARK   /   MARKET STREET" x="24" y="24" width="724" height="53">
+              <text id="6:759" name="NORTH PARK   /   MARKET STREET" x="16" y="16" width="692" height="21" />
+            </frame>
+            <frame id="6:760" name="●  Gather &amp; Grain — Market Street" x="24" y="101" width="724" height="53">
+              <text id="6:761" name="●  Gather &amp; Grain — Market Street" x="16" y="16" width="692" height="21" />
+            </frame>
+            <frame id="6:762" name="GARDEN LANE   /   RIVER WALK" x="24" y="178" width="724" height="53">
+              <text id="6:763" name="GARDEN LANE   /   RIVER WALK" x="16" y="16" width="692" height="21" />
+            </frame>
+          </frame>
+          <text id="6:764" name="Map preview • Market Street, Brooksi" x="24" y="348" width="772" height="21" />
+        </frame>
+        <frame id="6:765" name="Market Street location" x="844" y="0" width="436" height="334">
+          <text id="6:766" name="YOUR LOCAL GATHERING SPOT" x="32" y="32" width="372" height="21" />
+          <text id="6:767" name="Market Street" x="32" y="69" width="372" height="41" />
+          <text id="6:768" name="123 Market Street
+Brookside, CA 9000" x="32" y="126" width="372" height="54" />
+          <text id="6:769" name="Mon–Fri  7am–9pm
+Sat–Sun  8am–10pm" x="32" y="196" width="372" height="42" />
+          <instance id="6:770" name="Button" x="32" y="254" width="157" height="48" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:20" name="Our story" x="0" y="2963" width="1440" height="630">
+      <frame id="6:772" name="Neighborhood café photograph" x="80" y="80" width="608" height="470" />
+      <frame id="6:773" name="Story message" x="752" y="110" width="608" height="410">
+        <text id="6:774" name="A PLACE TO COME TOGETHER" x="0" y="0" width="608" height="21" />
+        <text id="6:775" name="Good company.
+Honest ingredients." x="0" y="45" width="608" height="110" />
+        <text id="6:776" name="We believe the best moments happen a" x="0" y="179" width="608" height="81" />
+        <text id="6:777" name="Thoughtful ingredients, food made wi" x="0" y="284" width="608" height="54" />
+        <instance id="6:778" name="Button" x="0" y="362" width="126" height="48" />
+      </frame>
+    </frame>
+    <frame id="6:21" name="Newsletter" x="0" y="3593" width="1440" height="350">
+      <frame id="6:780" name="Newsletter introduction" x="80" y="80" width="560" height="190">
+        <text id="6:781" name="A LITTLE GOODNESS IN YOUR INBOX" x="0" y="0" width="560" height="21" />
+        <text id="6:782" name="Let’s stay in good company." x="0" y="37" width="560" height="110" />
+        <text id="6:783" name="New flavors, local happenings, and l" x="0" y="163" width="560" height="27" />
+      </frame>
+      <frame id="6:784" name="Newsletter form" x="704" y="100" width="656" height="150">
+        <frame id="6:785" name="Email and subscribe" x="0" y="0" width="656" height="76">
+          <instance id="6:786" name="Field" x="0" y="0" width="507" height="76" />
+          <instance id="6:789" name="Button" x="519" y="14" width="137" height="48" />
+        </frame>
+        <text id="6:791" name="By subscribing, you agree to our Pri" x="0" y="92" width="656" height="21" />
+        <text id="6:792" name="Instagram ↗   Facebook ↗   TikTok ↗" x="0" y="129" width="656" height="21" />
+      </frame>
+    </frame>
+    <frame id="6:22" name="Footer" x="0" y="3943" width="1440" height="399">
+      <frame id="6:793" name="Footer columns" x="80" y="80" width="1280" height="186">
+        <frame id="6:794" name="Footer brand" x="0" y="0" width="657" height="78">
+          <text id="6:795" name="gather &amp; grain" x="0" y="0" width="657" height="41" />
+          <text id="6:796" name="Good food. Better together." x="0" y="57" width="657" height="21" />
+        </frame>
+        <frame id="6:797" name="EXPLORE" x="721" y="0" width="68" height="186">
+          <text id="6:798" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="6:799" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="6:800" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="6:801" name="Locations" x="0" y="99" width="68" height="21" />
+          <text id="6:802" name="Our Story" x="0" y="132" width="66" height="21" />
+          <text id="6:803" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="6:804" name="VISIT US" x="853" y="0" width="147" height="153">
+          <text id="6:805" name="VISIT US" x="0" y="0" width="56" height="21" />
+          <text id="6:806" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="6:807" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="6:808" name="Mon–Fri 7am–9pm" x="0" y="99" width="130" height="21" />
+          <text id="6:809" name="Sat–Sun 8am–10pm" x="0" y="132" width="139" height="21" />
+        </frame>
+        <frame id="6:810" name="SAY HELLO" x="1064" y="0" width="216" height="153">
+          <text id="6:811" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="6:812" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="6:813" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="6:814" name="Instagram ↗  Facebook ↗" x="0" y="99" width="168" height="21" />
+          <text id="6:815" name="TikTok ↗" x="0" y="132" width="57" height="21" />
+        </frame>
+      </frame>
+      <frame id="6:816" name="Legal links" x="80" y="298" width="1280" height="21">
+        <text id="6:817" name="© 2026 Gather &amp; Grain. All rights re" x="0" y="0" width="291" height="21" />
+        <text id="6:818" name="Privacy Policy    Terms &amp; Conditions" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2035" name="Prototype • Category card — Ice cream — ↗ [6:374]" x="80" y="954" width="302" height="76" />
+    <instance id="7:2037" name="Prototype • Category card — Burgers — ↗ [6:377]" x="406" y="954" width="302" height="76" />
+    <instance id="7:2039" name="Prototype • Category card — Pizza — ↗ [6:380]" x="732" y="954" width="302" height="76" />
+    <instance id="7:2041" name="Prototype • Category card — Café &amp; bakery — ↗ [6:383]" x="1058" y="954" width="302" height="76" />
+    <instance id="7:2043" name="Prototype • Product card — Plant-based — The garden burger [6:393]" x="80" y="1230" width="302" height="439" />
+    <instance id="7:2045" name="Prototype • Product card — House favorite — Burrata &amp; basil pizza [6:404]" x="406" y="1230" width="302" height="439" />
+    <instance id="7:2047" name="Prototype • Product card — Small batch — Pistachio daydream [6:415]" x="732" y="1230" width="302" height="439" />
+    <instance id="7:2049" name="Prototype • Product card — Freshly baked — Sunday morning bun [6:426]" x="1058" y="1230" width="302" height="439" />
+    <instance id="7:2051" name="Prototype • gather &amp; grain [I6:3;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2053" name="Prototype • Menu [I6:3;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2055" name="Prototype • Offers [I6:3;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2057" name="Prototype • Our Story [I6:3;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2059" name="Prototype • Locations [I6:3;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2061" name="Prototype • Contact [I6:3;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2063" name="Prototype • Our story  ↗ [I6:778;4:124]" x="776" y="3441" width="78" height="36" />
+    <instance id="7:2065" name="Prototype • gather &amp; grain [6:795]" x="80" y="4023" width="657" height="41" />
+    <instance id="7:2067" name="Prototype • Menu [6:799]" x="798.5" y="4048.5" width="44" height="36" />
+    <instance id="7:2069" name="Prototype • Offers [6:800]" x="800.5" y="4081.5" width="44" height="36" />
+    <instance id="7:2071" name="Prototype • Locations [6:801]" x="801" y="4114.5" width="68" height="36" />
+    <instance id="7:2073" name="Prototype • Our Story [6:802]" x="801" y="4147.5" width="66" height="36" />
+    <instance id="7:2075" name="Prototype • Contact [6:803]" x="801" y="4180.5" width="57" height="36" />
+    <instance id="7:2077" name="Prototype • 123 Market Street [6:806]" x="933" y="4048.5" width="120" height="36" />
+    <instance id="7:2079" name="Prototype • Brookside, CA 90000 [6:807]" x="933" y="4081.5" width="147" height="36" />
+    <instance id="7:2081" name="Prototype • hello@gatherandgrain.example [6:812]" x="1144" y="4048.5" width="216" height="36" />
+    <instance id="7:2083" name="Prototype • Order online  ↗ [I6:3;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2085" name="Prototype • Explore the menu  ↗ [6:363]" x="80" y="540" width="178" height="48" />
+    <instance id="7:2087" name="Prototype • Find your local  ↗ [6:365]" x="270" y="540" width="159" height="48" />
+    <instance id="7:2089" name="Prototype • View full menu  ↗ [6:390]" x="1201" y="1130" width="159" height="48" />
+    <instance id="7:2091" name="Prototype • Add  + [I6:393;4:182]" x="272" y="1601" width="90" height="48" />
+    <instance id="7:2093" name="Prototype • Add  + [I6:404;4:193]" x="598" y="1601" width="90" height="48" />
+    <instance id="7:2095" name="Prototype • Add  + [I6:415;4:204]" x="924" y="1601" width="90" height="48" />
+    <instance id="7:2097" name="Prototype • Add  + [I6:426;4:215]" x="1250" y="1601" width="90" height="48" />
+    <instance id="7:2099" name="Prototype • Try the seasonal scoop  ↗ [6:444]" x="644" y="2100.5" width="215" height="48" />
+    <instance id="7:2101" name="Prototype • Search  ↗ [6:752]" x="1251" y="2390" width="109" height="48" />
+    <instance id="7:2103" name="Prototype • Get directions  ↗ [6:770]" x="956" y="2744" width="157" height="48" />
+    <instance id="7:2105" name="Prototype • Our story  ↗ [6:778]" x="752" y="3435" width="126" height="48" />
+    <instance id="7:2107" name="Prototype • Sign me up  ↗ [6:789]" x="1223" y="3707" width="137" height="48" />
+    <instance id="7:2109" name="Prototype • Store search [6:749]" x="909" y="2376" width="330" height="76" />
+  </frame>
+  <frame id="3:5" name="Desktop 2 — Menu" x="4565" y="1192" width="1440" height="3080">
+    <instance id="6:23" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="6:34" name="Menu hero" x="0" y="96" width="1440" height="371">
+      <text id="6:35" name="FRESHLY MADE. HAPPILY SHARED." x="80" y="64" width="227" height="21" />
+      <frame id="6:36" name="Menu heading and introduction" x="80" y="109" width="1280" height="198">
+        <frame id="6:37" name="Menu title" x="0" y="16" width="770" height="166">
+          <text id="6:38" name="Find your new
+favorite thing." x="0" y="0" width="770" height="166" />
+        </frame>
+        <frame id="6:39" name="Menu introduction" x="850" y="0" width="430" height="198">
+          <text id="6:40" name="From golden buns and stone-baked slices to s" x="0" y="0" width="430" height="81" />
+          <instance id="6:41" name="Button" x="0" y="105" width="168" height="48" />
+          <text id="6:43" name="Pickup from Market Street  •  Open until 9pm" x="0" y="177" width="430" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:44" name="Menu filters" x="0" y="467" width="1440" height="96">
+      <frame id="6:45" name="Category filter tabs" x="80" y="24" width="1280" height="48">
+        <instance id="6:46" name="Button" x="0" y="0" width="124" height="48" />
+        <instance id="6:48" name="Button" x="136" y="0" width="98" height="48" />
+        <instance id="6:50" name="Button" x="246" y="0" width="80" height="48" />
+        <instance id="6:52" name="Button" x="338" y="0" width="114" height="48" />
+        <instance id="6:54" name="Button" x="464" y="0" width="140" height="48" />
+        <instance id="6:56" name="Button" x="616" y="0" width="88" height="48" />
+      </frame>
+    </frame>
+    <frame id="6:58" name="Burgers &amp; stone-baked pizza" x="0" y="563" width="1440" height="604">
+      <frame id="6:59" name="Burgers &amp; stone-baked pizza heading" x="80" y="48" width="1280" height="41">
+        <text id="6:60" name="Burgers &amp; stone-baked pizza" x="0" y="0" width="472" height="41" />
+        <text id="6:61" name="BIG CRAVINGS, SORTED." x="1117" y="10" width="163" height="21" />
+      </frame>
+      <frame id="6:62" name="Burgers &amp; stone-baked pizza product grid" x="80" y="117" width="1280" height="439">
+        <instance id="6:63" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="6:76" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="6:87" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="6:100" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="6:111" name="Scoops &amp; sweet things" x="0" y="1167" width="1440" height="604">
+      <frame id="6:112" name="Scoops &amp; sweet things heading" x="80" y="48" width="1280" height="41">
+        <text id="6:113" name="Scoops &amp; sweet things" x="0" y="0" width="363" height="41" />
+        <text id="6:114" name="SMALL BATCH. BIG SMILES." x="1097" y="10" width="183" height="21" />
+      </frame>
+      <frame id="6:115" name="Scoops &amp; sweet things product grid" x="80" y="117" width="1280" height="439">
+        <instance id="6:116" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="6:129" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="6:140" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="6:153" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="6:164" name="Café favorites" x="0" y="1771" width="1440" height="604">
+      <frame id="6:165" name="Café favorites heading" x="80" y="48" width="1280" height="41">
+        <text id="6:166" name="Café favorites" x="0" y="0" width="222" height="41" />
+        <text id="6:167" name="YOUR EVERYDAY RITUAL." x="1113" y="10" width="167" height="21" />
+      </frame>
+      <frame id="6:168" name="Café favorites product grid" x="80" y="117" width="1280" height="439">
+        <instance id="6:169" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="6:180" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="6:191" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="6:202" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="6:213" name="Dietary and allergen note" x="0" y="2375" width="1440" height="125">
+      <text id="6:214" name="Made for your kind of appetite." x="80" y="32" width="332" height="28" />
+      <text id="6:215" name="Vegetarian and plant-based options are marke" x="80" y="72" width="1280" height="21" />
+    </frame>
+    <frame id="6:216" name="Order call to action" x="0" y="2500" width="1440" height="205">
+      <text id="6:217" name="A good meal is just a few taps away." x="436.5" y="48" width="567" height="41" />
+      <instance id="6:218" name="Button" x="634" y="109" width="172" height="48" />
+    </frame>
+    <frame id="6:220" name="Footer" x="0" y="2705" width="1440" height="375">
+      <frame id="6:221" name="Footer columns" x="80" y="64" width="1280" height="186">
+        <frame id="6:222" name="Brand signature" x="0" y="0" width="238" height="86">
+          <text id="6:223" name="gather &amp; grain" x="0" y="0" width="238" height="41" />
+          <text id="6:224" name="Good food. Better together." x="0" y="65" width="188" height="21" />
+        </frame>
+        <frame id="6:225" name="Explore" x="441.66668701171875" y="0" width="68" height="186">
+          <text id="6:226" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="6:227" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="6:228" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="6:229" name="Our Story" x="0" y="99" width="66" height="21" />
+          <text id="6:230" name="Locations" x="0" y="132" width="68" height="21" />
+          <text id="6:231" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="6:232" name="Visit us" x="713.3333740234375" y="0" width="147" height="153">
+          <text id="6:233" name="VISIT US" x="0" y="0" width="56" height="21" />
+          <text id="6:234" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="6:235" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="6:236" name="Mon–Fri  7am–9pm" x="0" y="99" width="133" height="21" />
+          <text id="6:237" name="Sat–Sun  8am–10pm" x="0" y="132" width="142" height="21" />
+        </frame>
+        <frame id="6:238" name="Say hello" x="1064" y="0" width="216" height="120">
+          <text id="6:239" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="6:240" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="6:241" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="6:242" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+        </frame>
+      </frame>
+      <frame id="6:243" name="Legal links" x="80" y="290" width="1280" height="21">
+        <text id="6:244" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="6:245" name="Privacy Policy    Terms &amp; Conditions    Acce" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2111" name="Prototype • Product card — Plant-based — The garden burger [6:63]" x="80" y="680" width="302" height="439" />
+    <instance id="7:2113" name="Prototype • Product card — Plant-based — The house burger [6:76]" x="406" y="680" width="302" height="439" />
+    <instance id="7:2115" name="Prototype • Product card — House favorite — Burrata &amp; basil pizza [6:87]" x="732" y="680" width="302" height="439" />
+    <instance id="7:2117" name="Prototype • Product card — House favorite — The basil classic [6:100]" x="1058" y="680" width="302" height="439" />
+    <instance id="7:2119" name="Prototype • Product card — Small batch — Pistachio daydream [6:116]" x="80" y="1284" width="302" height="439" />
+    <instance id="7:2121" name="Prototype • Product card — Small batch — A little pistachio [6:129]" x="406" y="1284" width="302" height="439" />
+    <instance id="7:2123" name="Prototype • Product card — Freshly baked — Sunday morning bun [6:140]" x="732" y="1284" width="302" height="439" />
+    <instance id="7:2125" name="Prototype • Product card — Freshly baked — Coffee &amp; a bun [6:153]" x="1058" y="1284" width="302" height="439" />
+    <instance id="7:2127" name="Prototype • Product card — Freshly baked — The slow morning [6:169]" x="80" y="1888" width="302" height="439" />
+    <instance id="7:2129" name="Prototype • Product card — Freshly baked — Cinnamon share box [6:180]" x="406" y="1888" width="302" height="439" />
+    <instance id="7:2131" name="Prototype • Product card — Small batch — Afternoon scoop [6:191]" x="732" y="1888" width="302" height="439" />
+    <instance id="7:2133" name="Prototype • Product card — Plant-based — Lunch at Gather [6:202]" x="1058" y="1888" width="302" height="439" />
+    <instance id="7:2135" name="Prototype • gather &amp; grain [I6:23;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2137" name="Prototype • Menu [I6:23;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2139" name="Prototype • Offers [I6:23;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2141" name="Prototype • Our Story [I6:23;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2143" name="Prototype • Locations [I6:23;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2145" name="Prototype • Contact [I6:23;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2147" name="Prototype • gather &amp; grain [6:223]" x="80" y="2769" width="238" height="41" />
+    <instance id="7:2149" name="Prototype • Menu [6:227]" x="519.16650390625" y="2794.5" width="44" height="36" />
+    <instance id="7:2151" name="Prototype • Offers [6:228]" x="521.16650390625" y="2827.5" width="44" height="36" />
+    <instance id="7:2153" name="Prototype • Our Story [6:229]" x="521.66650390625" y="2860.5" width="66" height="36" />
+    <instance id="7:2155" name="Prototype • Locations [6:230]" x="521.66650390625" y="2893.5" width="68" height="36" />
+    <instance id="7:2157" name="Prototype • Contact [6:231]" x="521.66650390625" y="2926.5" width="57" height="36" />
+    <instance id="7:2159" name="Prototype • 123 Market Street [6:234]" x="793.33349609375" y="2794.5" width="120" height="36" />
+    <instance id="7:2161" name="Prototype • Brookside, CA 90000 [6:235]" x="793.33349609375" y="2827.5" width="147" height="36" />
+    <instance id="7:2163" name="Prototype • hello@gatherandgrain.example [6:240]" x="1144" y="2794.5" width="216" height="36" />
+    <instance id="7:2165" name="Prototype • Order online  ↗ [I6:23;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2167" name="Prototype • Start your order  ↗ [6:41]" x="930" y="310" width="168" height="48" />
+    <instance id="7:2169" name="Prototype • All favorites [6:46]" x="80" y="491" width="124" height="48" />
+    <instance id="7:2171" name="Prototype • Burgers [6:48]" x="216" y="491" width="98" height="48" />
+    <instance id="7:2173" name="Prototype • Pizza [6:50]" x="326" y="491" width="80" height="48" />
+    <instance id="7:2175" name="Prototype • Ice Cream [6:52]" x="418" y="491" width="114" height="48" />
+    <instance id="7:2177" name="Prototype • Café &amp; Bakery [6:54]" x="544" y="491" width="140" height="48" />
+    <instance id="7:2179" name="Prototype • Drinks [6:56]" x="696" y="491" width="88" height="48" />
+    <instance id="7:2181" name="Prototype • Add  + [I6:63;4:182]" x="272" y="1051" width="90" height="48" />
+    <instance id="7:2183" name="Prototype • Add  + [I6:76;4:182]" x="598" y="1051" width="90" height="48" />
+    <instance id="7:2185" name="Prototype • Add  + [I6:87;4:193]" x="924" y="1051" width="90" height="48" />
+    <instance id="7:2187" name="Prototype • Add  + [I6:100;4:193]" x="1250" y="1051" width="90" height="48" />
+    <instance id="7:2189" name="Prototype • Add  + [I6:116;4:204]" x="272" y="1655" width="90" height="48" />
+    <instance id="7:2191" name="Prototype • Add  + [I6:129;4:204]" x="598" y="1655" width="90" height="48" />
+    <instance id="7:2193" name="Prototype • Add  + [I6:140;4:215]" x="924" y="1655" width="90" height="48" />
+    <instance id="7:2195" name="Prototype • Add  + [I6:153;4:215]" x="1250" y="1655" width="90" height="48" />
+    <instance id="7:2197" name="Prototype • Add  + [I6:169;4:215]" x="272" y="2259" width="90" height="48" />
+    <instance id="7:2199" name="Prototype • Add  + [I6:180;4:215]" x="598" y="2259" width="90" height="48" />
+    <instance id="7:2201" name="Prototype • Add  + [I6:191;4:204]" x="924" y="2259" width="90" height="48" />
+    <instance id="7:2203" name="Prototype • Add  + [I6:202;4:182]" x="1250" y="2259" width="90" height="48" />
+    <instance id="7:2205" name="Prototype • Order for pickup  ↗ [6:218]" x="634" y="2609" width="172" height="48" />
+  </frame>
+  <frame id="3:6" name="Desktop 3 — Offers" x="6125" y="1192" width="1440" height="2604">
+    <instance id="6:534" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="6:545" name="Seasonal offers hero" x="0" y="96" width="1440" height="548">
+      <frame id="6:546" name="Seasonal offer split" x="80" y="64" width="1280" height="420">
+        <frame id="6:547" name="Seasonal offer message" x="0" y="29.5" width="656" height="361">
+          <text id="6:548" name="A LITTLE EXTRA GOODNESS" x="0" y="0" width="187" height="21" />
+          <text id="6:549" name="Good food.
+Lovely little perks." x="0" y="45" width="656" height="166" />
+          <text id="6:550" name="Your usual favorites, with a little somethin" x="0" y="235" width="656" height="54" />
+          <instance id="6:551" name="Button" x="0" y="313" width="231" height="48" />
+        </frame>
+        <frame id="6:553" name="Pistachio seasonal photography" x="720" y="0" width="560" height="420" />
+      </frame>
+    </frame>
+    <frame id="6:554" name="Current offers" x="0" y="644" width="1440" height="840">
+      <frame id="6:555" name="Offers section heading" x="80" y="64" width="1280" height="55">
+        <text id="6:556" name="More reasons to gather." x="0" y="0" width="507" height="55" />
+        <text id="6:557" name="FRESH OFFERS. HAPPY DAYS." x="1087" y="17" width="193" height="21" />
+      </frame>
+      <frame id="6:558" name="Offer card row 1" x="80" y="151" width="1280" height="275">
+        <instance id="6:559" name="Offer card" x="0" y="0" width="628" height="275" />
+        <instance id="6:566" name="Offer card" x="652" y="0" width="628" height="275" />
+      </frame>
+      <frame id="6:574" name="Offer card row 2" x="80" y="458" width="1280" height="318">
+        <instance id="6:575" name="Offer card" x="0" y="0" width="628" height="318" />
+        <instance id="6:582" name="Offer card" x="652" y="0" width="628" height="318" />
+      </frame>
+    </frame>
+    <frame id="6:589" name="Gather club benefits" x="0" y="1484" width="1440" height="482">
+      <text id="6:590" name="Your kind of club." x="80" y="64" width="378" height="55" />
+      <frame id="6:591" name="Gather club benefits" x="80" y="159" width="1280" height="198">
+        <frame id="6:592" name="A warm welcome" x="0" y="0" width="410.6666564941406" height="198">
+          <text id="6:593" name="01" x="28" y="28" width="24" height="28" />
+          <text id="6:594" name="A warm welcome" x="28" y="72" width="354.6666564941406" height="28" />
+          <text id="6:595" name="Be the first to hear about new flavors and n" x="28" y="116" width="354.6666564941406" height="54" />
+        </frame>
+        <frame id="6:596" name="Little surprises" x="434.6666564941406" y="0" width="410.66668701171875" height="198">
+          <text id="6:597" name="02" x="28" y="28" width="26" height="28" />
+          <text id="6:598" name="Little surprises" x="28" y="72" width="354.66668701171875" height="28" />
+          <text id="6:599" name="Enjoy members-only offers and a treat during" x="28" y="116" width="354.66668701171875" height="54" />
+        </frame>
+        <frame id="6:600" name="More good together" x="869.3333740234375" y="0" width="410.66668701171875" height="198">
+          <text id="6:601" name="03" x="28" y="28" width="26" height="28" />
+          <text id="6:602" name="More good together" x="28" y="72" width="354.66668701171875" height="28" />
+          <text id="6:603" name="Bring your people, find your favorites, and " x="28" y="116" width="354.66668701171875" height="54" />
+        </frame>
+      </frame>
+      <text id="6:604" name="Offers are subject to availability and may v" x="80" y="397" width="1280" height="21" />
+    </frame>
+    <frame id="6:605" name="Newsletter signup" x="0" y="1966" width="1440" height="263">
+      <frame id="6:606" name="Newsletter split" x="80" y="64" width="1280" height="135">
+        <frame id="6:607" name="Newsletter message" x="0" y="0" width="716" height="135">
+          <text id="6:608" name="THE GOOD STUFF, FIRST." x="0" y="0" width="164" height="21" />
+          <text id="6:609" name="A little perk in your inbox." x="0" y="37" width="716" height="55" />
+          <text id="6:610" name="Sign up for Gather notes: seasonal specials," x="0" y="108" width="716" height="27" />
+        </frame>
+        <frame id="6:611" name="Newsletter form" x="780" y="0.5" width="500" height="134">
+          <frame id="6:612" name="Email and subscribe" x="0" y="0" width="500" height="76">
+            <instance id="6:613" name="Field" x="0" y="0" width="349" height="76" />
+            <instance id="6:616" name="Button" x="361" y="0" width="139" height="48" />
+          </frame>
+          <text id="6:618" name="By subscribing you agree to our Privacy Poli" x="0" y="92" width="500" height="42" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:619" name="Footer" x="0" y="2229" width="1440" height="375">
+      <frame id="6:620" name="Footer columns" x="80" y="64" width="1280" height="186">
+        <frame id="6:621" name="Brand signature" x="0" y="0" width="238" height="86">
+          <text id="6:622" name="gather &amp; grain" x="0" y="0" width="238" height="41" />
+          <text id="6:623" name="Good food. Better together." x="0" y="65" width="188" height="21" />
+        </frame>
+        <frame id="6:624" name="Explore" x="441.66668701171875" y="0" width="68" height="186">
+          <text id="6:625" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="6:626" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="6:627" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="6:628" name="Our Story" x="0" y="99" width="66" height="21" />
+          <text id="6:629" name="Locations" x="0" y="132" width="68" height="21" />
+          <text id="6:630" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="6:631" name="Visit us" x="713.3333740234375" y="0" width="147" height="153">
+          <text id="6:632" name="VISIT US" x="0" y="0" width="56" height="21" />
+          <text id="6:633" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="6:634" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="6:635" name="Mon–Fri  7am–9pm" x="0" y="99" width="133" height="21" />
+          <text id="6:636" name="Sat–Sun  8am–10pm" x="0" y="132" width="142" height="21" />
+        </frame>
+        <frame id="6:637" name="Say hello" x="1064" y="0" width="216" height="120">
+          <text id="6:638" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="6:639" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="6:640" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="6:641" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+        </frame>
+      </frame>
+      <frame id="6:642" name="Legal links" x="80" y="290" width="1280" height="21">
+        <text id="6:643" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="6:644" name="Privacy Policy    Terms &amp; Conditions    Acce" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2207" name="Prototype • Offer card — LUNCH FROM $15 — A little midday happiness. [6:559]" x="80" y="795" width="628" height="275" />
+    <instance id="7:2209" name="Prototype • Offer card — TUESDAY TREAT — Good things come in twos. [6:566]" x="732" y="795" width="628" height="275" />
+    <instance id="7:2211" name="Prototype • Offer card — THE MORNING RITUAL — Coffee tastes better with company. [6:575]" x="80" y="1102" width="628" height="318" />
+    <instance id="7:2213" name="Prototype • Offer card — PIZZA NIGHT • $24 — Make a night of it. [6:582]" x="732" y="1102" width="628" height="318" />
+    <instance id="7:2215" name="Prototype • gather &amp; grain [I6:534;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2217" name="Prototype • Menu [I6:534;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2219" name="Prototype • Offers [I6:534;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2221" name="Prototype • Our Story [I6:534;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2223" name="Prototype • Locations [I6:534;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2225" name="Prototype • Contact [I6:534;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2227" name="Prototype • gather &amp; grain [6:622]" x="80" y="2293" width="238" height="41" />
+    <instance id="7:2229" name="Prototype • Menu [6:626]" x="519.16650390625" y="2318.5" width="44" height="36" />
+    <instance id="7:2231" name="Prototype • Offers [6:627]" x="521.16650390625" y="2351.5" width="44" height="36" />
+    <instance id="7:2233" name="Prototype • Our Story [6:628]" x="521.66650390625" y="2384.5" width="66" height="36" />
+    <instance id="7:2235" name="Prototype • Locations [6:629]" x="521.66650390625" y="2417.5" width="68" height="36" />
+    <instance id="7:2237" name="Prototype • Contact [6:630]" x="521.66650390625" y="2450.5" width="57" height="36" />
+    <instance id="7:2239" name="Prototype • 123 Market Street [6:633]" x="793.33349609375" y="2318.5" width="120" height="36" />
+    <instance id="7:2241" name="Prototype • Brookside, CA 90000 [6:634]" x="793.33349609375" y="2351.5" width="147" height="36" />
+    <instance id="7:2243" name="Prototype • hello@gatherandgrain.example [6:639]" x="1144" y="2318.5" width="216" height="36" />
+    <instance id="7:2245" name="Prototype • Order online  ↗ [I6:534;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2247" name="Prototype • Explore this week’s offers  ↓ [6:551]" x="80" y="502.5" width="231" height="48" />
+    <instance id="7:2249" name="Prototype • Order lunch  ↗ [I6:559;4:224]" x="112" y="958" width="141" height="48" />
+    <instance id="7:2251" name="Prototype • Find your local  ↗ [I6:566;4:231]" x="764" y="958" width="159" height="48" />
+    <instance id="7:2253" name="Prototype • See café favorites  ↗ [I6:575;4:231]" x="112" y="1308" width="180" height="48" />
+    <instance id="7:2255" name="Prototype • Plan pizza night  ↗ [I6:582;4:224]" x="764" y="1265" width="164" height="48" />
+    <instance id="7:2257" name="Prototype • Join the list  ↗ [6:616]" x="1221" y="2030.5" width="139" height="48" />
+  </frame>
+  <frame id="3:7" name="Desktop 4 — Locations" x="7685" y="1192" width="1440" height="2632">
+    <instance id="6:246" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="6:257" name="Locations hero" x="0" y="96" width="1440" height="422">
+      <text id="6:258" name="YOUR NEIGHBORHOOD. YOUR GATHERING SPOT." x="80" y="80" width="1280" height="21" />
+      <text id="6:259" name="A warm welcome,
+just around the corner." x="80" y="125" width="1280" height="166" />
+      <text id="6:260" name="Find your local Gather &amp; Grain for fresh coff" x="80" y="315" width="1280" height="27" />
+    </frame>
+    <frame id="6:261" name="Find a location" x="0" y="518" width="1440" height="156">
+      <instance id="6:262" name="Field" x="80" y="40" width="892" height="76" />
+      <instance id="6:265" name="Button" x="996" y="54" width="172" height="48" />
+      <instance id="6:267" name="Button" x="1192" y="54" width="168" height="48" />
+    </frame>
+    <frame id="6:269" name="Our neighborhood locations" x="0" y="674" width="1440" height="1078">
+      <frame id="6:270" name="Locations heading" x="80" y="80" width="1280" height="55">
+        <text id="6:271" name="Good things are close by." x="0" y="0" width="534" height="55" />
+        <text id="6:272" name="3 LOCATIONS IN BROOKSIDE" x="1089" y="0" width="191" height="21" />
+      </frame>
+      <frame id="6:273" name="Brookside neighborhood map" x="80" y="167" width="1280" height="387">
+        <frame id="6:274" name="Map controls" x="24" y="24" width="1232" height="28">
+          <text id="6:275" name="BROOKSIDE NEIGHBORHOOD MAP" x="0" y="0" width="231" height="21" />
+          <text id="6:276" name="−    +" x="1178" y="0" width="54" height="28" />
+        </frame>
+        <frame id="6:277" name="Neighborhood districts" x="24" y="68" width="1232" height="258">
+          <frame id="6:278" name="North Park district" x="24" y="24" width="378.6666564941406" height="210">
+            <text id="6:279" name="NORTH PARK" x="24" y="24" width="330.6666564941406" height="21" />
+            <text id="6:280" name="Green spaces,
+good coffee." x="24" y="65" width="330.6666564941406" height="56" />
+            <frame id="6:281" name="North Park location marker" x="24" y="141" width="141" height="45">
+              <text id="6:282" name="●  02  North Park" x="12" y="12" width="117" height="21" />
+            </frame>
+          </frame>
+          <frame id="6:283" name="Market Street district" x="426.6666564941406" y="24" width="378.66668701171875" height="210">
+            <text id="6:284" name="MARKET STREET" x="24" y="24" width="330.66668701171875" height="21" />
+            <text id="6:285" name="The heart of
+the neighborhood." x="24" y="65" width="330.66668701171875" height="56" />
+            <frame id="6:286" name="Market Street location marker" x="24" y="141" width="160" height="45">
+              <text id="6:287" name="●  01  Market Street" x="12" y="12" width="136" height="21" />
+            </frame>
+          </frame>
+          <frame id="6:288" name="Riverside district" x="829.3333740234375" y="24" width="378.66668701171875" height="210">
+            <text id="6:289" name="RIVERSIDE WALK" x="24" y="24" width="330.66668701171875" height="21" />
+            <text id="6:290" name="A slower pace.
+A sweeter stop." x="24" y="65" width="330.66668701171875" height="56" />
+            <frame id="6:291" name="Riverside location marker" x="24" y="141" width="132" height="45">
+              <text id="6:292" name="●  03  Riverside" x="12" y="12" width="108" height="21" />
+            </frame>
+          </frame>
+        </frame>
+        <text id="6:293" name="Garden Lane  ━━━━━━━━━━━   Market Street   ━━" x="24" y="342" width="1232" height="21" />
+      </frame>
+      <frame id="6:294" name="Store results" x="80" y="586" width="1280" height="412">
+        <frame id="6:295" name="Market Street store" x="0" y="0" width="410.6666564941406" height="412">
+          <text id="6:296" name="01  /  OPEN TODAY" x="28" y="28" width="354.6666564941406" height="21" />
+          <text id="6:297" name="Market Street" x="28" y="67" width="354.6666564941406" height="41" />
+          <text id="6:298" name="123 Market Street
+Brookside, CA 90000" x="28" y="126" width="354.6666564941406" height="54" />
+          <text id="6:299" name="Mon–Fri  7am–9pm
+Sat–Sun  8am–10pm" x="28" y="198" width="354.6666564941406" height="42" />
+          <text id="6:300" name="Coffee • Full menu • Patio" x="28" y="258" width="354.6666564941406" height="21" />
+          <instance id="6:301" name="Button" x="28" y="297" width="157" height="48" />
+          <text id="6:303" name="(555) 010-2020" x="28" y="363" width="354.6666564941406" height="21" />
+        </frame>
+        <frame id="6:304" name="North Park store" x="434.6666564941406" y="0" width="410.66668701171875" height="412">
+          <text id="6:305" name="02  /  OPEN TODAY" x="28" y="28" width="354.66668701171875" height="21" />
+          <text id="6:306" name="North Park" x="28" y="67" width="354.66668701171875" height="41" />
+          <text id="6:307" name="48 Garden Lane
+Brookside, CA 90001" x="28" y="126" width="354.66668701171875" height="54" />
+          <text id="6:308" name="Mon–Fri  7am–8pm
+Sat–Sun  8am–9pm" x="28" y="198" width="354.66668701171875" height="42" />
+          <text id="6:309" name="Coffee • Bakery • Pet friendly" x="28" y="258" width="354.66668701171875" height="21" />
+          <instance id="6:310" name="Button" x="28" y="297" width="157" height="48" />
+          <text id="6:312" name="(555) 010-2020" x="28" y="363" width="354.66668701171875" height="21" />
+        </frame>
+        <frame id="6:313" name="Riverside store" x="869.3333740234375" y="0" width="410.66668701171875" height="412">
+          <text id="6:314" name="03  /  OPEN TODAY" x="28" y="28" width="354.66668701171875" height="21" />
+          <text id="6:315" name="Riverside" x="28" y="67" width="354.66668701171875" height="41" />
+          <text id="6:316" name="210 River Road
+Brookside, CA 90002" x="28" y="126" width="354.66668701171875" height="54" />
+          <text id="6:317" name="Mon–Fri  8am–9pm
+Sat–Sun  8am–10pm" x="28" y="198" width="354.66668701171875" height="42" />
+          <text id="6:318" name="Full menu • Ice cream • Patio" x="28" y="258" width="354.66668701171875" height="21" />
+          <instance id="6:319" name="Button" x="28" y="297" width="157" height="48" />
+          <text id="6:321" name="(555) 010-2020" x="28" y="363" width="354.66668701171875" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:322" name="Pickup invitation" x="0" y="1752" width="1440" height="465">
+      <frame id="6:323" name="Coffee and bakery photograph" x="80" y="82.5" width="480" height="300" />
+      <frame id="6:324" name="Pickup message" x="608" y="80" width="752" height="305">
+        <text id="6:325" name="YOUR FAVORITES, ON YOUR SCHEDULE" x="0" y="0" width="752" height="21" />
+        <text id="6:326" name="Order ahead.
+Settle in or take away." x="0" y="45" width="752" height="110" />
+        <text id="6:327" name="Your coffee break, lunch catch-up, or sweet l" x="0" y="179" width="752" height="54" />
+        <instance id="6:328" name="Button" x="0" y="257" width="172" height="48" />
+      </frame>
+    </frame>
+    <frame id="6:330" name="Footer" x="0" y="2217" width="1440" height="415">
+      <frame id="6:331" name="Footer columns" x="80" y="80" width="1280" height="186">
+        <frame id="6:332" name="Brand signoff" x="0" y="0" width="320" height="92">
+          <text id="6:333" name="gather &amp; grain" x="0" y="0" width="320" height="41" />
+          <text id="6:334" name="Good food. Better together." x="0" y="65" width="320" height="27" />
+        </frame>
+        <frame id="6:335" name="Explore" x="496.33331298828125" y="0" width="68" height="186">
+          <text id="6:336" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="6:337" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="6:338" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="6:339" name="Locations" x="0" y="99" width="68" height="21" />
+          <text id="6:340" name="Our Story" x="0" y="132" width="66" height="21" />
+          <text id="6:341" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="6:342" name="Visit" x="740.6666259765625" y="0" width="147" height="153">
+          <text id="6:343" name="VISIT" x="0" y="0" width="35" height="21" />
+          <text id="6:344" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="6:345" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="6:346" name="Mon–Fri 7am–9pm" x="0" y="99" width="130" height="21" />
+          <text id="6:347" name="Sat–Sun 8am–10pm" x="0" y="132" width="139" height="21" />
+        </frame>
+        <frame id="6:348" name="Say hello" x="1064" y="0" width="216" height="153">
+          <text id="6:349" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="6:350" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="6:351" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="6:352" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+          <text id="6:353" name="TikTok ↗" x="0" y="132" width="57" height="21" />
+        </frame>
+      </frame>
+      <frame id="6:354" name="Legal row" x="80" y="314" width="1280" height="21">
+        <text id="6:355" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="6:356" name="Privacy Policy    Terms &amp; Conditions    Acces" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2259" name="Prototype • gather &amp; grain [I6:246;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2261" name="Prototype • Menu [I6:246;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2263" name="Prototype • Offers [I6:246;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2265" name="Prototype • Our Story [I6:246;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2267" name="Prototype • Locations [I6:246;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2269" name="Prototype • Contact [I6:246;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2271" name="Prototype • gather &amp; grain [6:333]" x="80" y="2297" width="320" height="41" />
+    <instance id="7:2273" name="Prototype • Menu [6:337]" x="573.8330078125" y="2322.5" width="44" height="36" />
+    <instance id="7:2275" name="Prototype • Offers [6:338]" x="575.8330078125" y="2355.5" width="44" height="36" />
+    <instance id="7:2277" name="Prototype • Locations [6:339]" x="576.3330078125" y="2388.5" width="68" height="36" />
+    <instance id="7:2279" name="Prototype • Our Story [6:340]" x="576.3330078125" y="2421.5" width="66" height="36" />
+    <instance id="7:2281" name="Prototype • Contact [6:341]" x="576.3330078125" y="2454.5" width="57" height="36" />
+    <instance id="7:2283" name="Prototype • 123 Market Street [6:344]" x="820.6669921875" y="2322.5" width="120" height="36" />
+    <instance id="7:2285" name="Prototype • Brookside, CA 90000 [6:345]" x="820.6669921875" y="2355.5" width="147" height="36" />
+    <instance id="7:2287" name="Prototype • hello@gatherandgrain.example [6:350]" x="1144" y="2322.5" width="216" height="36" />
+    <instance id="7:2289" name="Prototype • Order online  ↗ [I6:246;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2291" name="Prototype • Search locations  ↗ [6:265]" x="996" y="572" width="172" height="48" />
+    <instance id="7:2293" name="Prototype • Use my location  ↗ [6:267]" x="1192" y="572" width="168" height="48" />
+    <instance id="7:2295" name="Prototype • Get directions  ↗ [6:301]" x="108" y="1557" width="157" height="48" />
+    <instance id="7:2297" name="Prototype • Get directions  ↗ [6:310]" x="542.6669921875" y="1557" width="157" height="48" />
+    <instance id="7:2299" name="Prototype • Get directions  ↗ [6:319]" x="977.3330078125" y="1557" width="157" height="48" />
+    <instance id="7:2301" name="Prototype • Order for pickup  ↗ [6:328]" x="608" y="2089" width="172" height="48" />
+    <instance id="7:2303" name="Prototype • Store search [6:262]" x="80" y="558" width="892" height="76" />
+    <instance id="7:2305" name="Prototype • Map location [6:281]" x="152" y="1074" width="141" height="45" />
+    <instance id="7:2307" name="Prototype • Map location [6:286]" x="554.6669921875" y="1074" width="160" height="45" />
+    <instance id="7:2309" name="Prototype • Map location [6:291]" x="957.3330078125" y="1074" width="132" height="45" />
+  </frame>
+  <frame id="3:8" name="Desktop 5 — Our Story" x="9245" y="1192" width="1440" height="2917">
+    <instance id="6:447" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="6:458" name="Our story hero" x="0" y="96" width="1440" height="670">
+      <frame id="6:459" name="Story introduction" x="80" y="161" width="608" height="348">
+        <text id="6:460" name="A PLACE TO COME TOGETHER" x="0" y="0" width="608" height="18" />
+        <text id="6:461" name="A good table.
+An open door." x="0" y="42" width="608" height="156" />
+        <text id="6:462" name="Food is our way of bringing people togethe" x="0" y="222" width="608" height="54" />
+        <instance id="6:463" name="Button" x="0" y="300" width="219" height="48" />
+      </frame>
+      <frame id="6:465" name="Sunlit neighborhood café" x="752" y="80" width="608" height="510" />
+    </frame>
+    <frame id="6:466" name="How we began" x="0" y="766" width="1440" height="398">
+      <frame id="6:467" name="Origin headline" x="80" y="80" width="600" height="144">
+        <text id="6:468" name="OUR KIND OF PLACE" x="0" y="0" width="600" height="18" />
+        <text id="6:469" name="It started with a simple idea." x="0" y="34" width="600" height="110" />
+      </frame>
+      <frame id="6:470" name="Origin story" x="760" y="80" width="600" height="238">
+        <text id="6:471" name="What if the neighborhood had a place for a" x="0" y="0" width="600" height="81" />
+        <text id="6:472" name="Gather &amp; Grain is built around those every" x="0" y="105" width="600" height="81" />
+        <text id="6:473" name="A café at heart. A table for everyone." x="0" y="210" width="600" height="28" />
+      </frame>
+    </frame>
+    <frame id="6:474" name="What matters to us" x="0" y="1164" width="1440" height="539">
+      <text id="6:475" name="GOOD FOOD, WITH GOOD INTENTIONS" x="80" y="80" width="1280" height="18" />
+      <text id="6:476" name="The little things make the difference." x="80" y="130" width="1280" height="55" />
+      <frame id="6:477" name="Values cards" x="80" y="217" width="1280" height="242">
+        <frame id="6:478" name="Made with care" x="0" y="0" width="410.6666564941406" height="242">
+          <text id="6:479" name="01" x="32" y="32" width="346.6666564941406" height="18" />
+          <text id="6:480" name="Made with care" x="32" y="74" width="346.6666564941406" height="34" />
+          <text id="6:481" name="We keep our recipes honest and our flavors" x="32" y="132" width="346.6666564941406" height="78" />
+        </frame>
+        <frame id="6:482" name="Room for everyone" x="434.6666564941406" y="0" width="410.66668701171875" height="242">
+          <text id="6:483" name="02" x="32" y="32" width="346.66668701171875" height="18" />
+          <text id="6:484" name="Room for everyone" x="32" y="74" width="346.66668701171875" height="34" />
+          <text id="6:485" name="Plant-based bites, comforting classics, an" x="32" y="132" width="346.66668701171875" height="52" />
+        </frame>
+        <frame id="6:486" name="Rooted in community" x="869.3333740234375" y="0" width="410.66668701171875" height="242">
+          <text id="6:487" name="03" x="32" y="32" width="346.66668701171875" height="18" />
+          <text id="6:488" name="Rooted in community" x="32" y="74" width="346.66668701171875" height="34" />
+          <text id="6:489" name="We’re here for everyday moments: friendly " x="32" y="132" width="346.66668701171875" height="78" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:490" name="One place many cravings" x="0" y="1703" width="1440" height="601">
+      <text id="6:491" name="FROM FIRST SIP TO LAST SCOOP" x="80" y="80" width="1280" height="18" />
+      <text id="6:492" name="However your day tastes." x="80" y="130" width="1280" height="55" />
+      <frame id="6:493" name="Food specialties" x="80" y="217" width="1280" height="304">
+        <frame id="6:494" name="Something hearty" x="0" y="0" width="302" height="304">
+          <frame id="6:495" name="Something hearty photo" x="0" y="0" width="302" height="220" />
+          <text id="6:496" name="Something hearty" x="0" y="236" width="302" height="28" />
+          <text id="6:497" name="Burgers made for a proper appetite." x="0" y="280" width="302" height="24" />
+        </frame>
+        <frame id="6:498" name="Something to share" x="326" y="0" width="302" height="304">
+          <frame id="6:499" name="Something to share photo" x="0" y="0" width="302" height="220" />
+          <text id="6:500" name="Something to share" x="0" y="236" width="302" height="28" />
+          <text id="6:501" name="Fresh pizza. One more slice." x="0" y="280" width="302" height="24" />
+        </frame>
+        <frame id="6:502" name="Something sweet" x="652" y="0" width="302" height="304">
+          <frame id="6:503" name="Something sweet photo" x="0" y="0" width="302" height="220" />
+          <text id="6:504" name="Something sweet" x="0" y="236" width="302" height="28" />
+          <text id="6:505" name="Small-batch scoops, big smiles." x="0" y="280" width="302" height="24" />
+        </frame>
+        <frame id="6:506" name="Something familiar" x="978" y="0" width="302" height="304">
+          <frame id="6:507" name="Something familiar photo" x="0" y="0" width="302" height="220" />
+          <text id="6:508" name="Something familiar" x="0" y="236" width="302" height="28" />
+          <text id="6:509" name="Coffee and bakes, every morning." x="0" y="280" width="302" height="24" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:510" name="Community invitation" x="0" y="2304" width="1440" height="252">
+      <frame id="6:511" name="Invitation copy" x="64" y="64" width="1043" height="124">
+        <text id="6:512" name="YOUR NEXT GOOD MOMENT STARTS HERE" x="0" y="0" width="1043" height="18" />
+        <text id="6:513" name="Pull up a chair." x="0" y="30" width="1043" height="55" />
+        <text id="6:514" name="There’s always a place for you at Gather &amp;" x="0" y="97" width="1043" height="27" />
+      </frame>
+      <instance id="6:515" name="Button" x="1171" y="102" width="205" height="48" />
+    </frame>
+    <frame id="6:517" name="Footer" x="0" y="2556" width="1440" height="361">
+      <frame id="6:518" name="Footer columns" x="80" y="80" width="1280" height="135">
+        <frame id="6:519" name="Brand sign-off" x="0" y="0" width="272" height="81">
+          <text id="6:520" name="gather &amp; grain" x="0" y="0" width="272" height="44" />
+          <text id="6:521" name="Good food. Better together." x="0" y="60" width="272" height="21" />
+        </frame>
+        <frame id="6:522" name="Explore" x="336" y="0" width="272" height="135">
+          <text id="6:523" name="EXPLORE" x="0" y="0" width="272" height="18" />
+          <text id="6:524" name="Menu
+Offers
+Locations
+Our Story
+Contact" x="0" y="30" width="272" height="105" />
+        </frame>
+        <frame id="6:525" name="Visit" x="672" y="0" width="272" height="114">
+          <text id="6:526" name="VISIT" x="0" y="0" width="272" height="18" />
+          <text id="6:527" name="123 Market Street
+Brookside, CA 90000
+Mon–" x="0" y="30" width="272" height="84" />
+        </frame>
+        <frame id="6:528" name="Say hello" x="1008" y="0" width="272" height="114">
+          <text id="6:529" name="SAY HELLO" x="0" y="0" width="272" height="18" />
+          <text id="6:530" name="hello@gatherandgrain.example
+(555) 010-202" x="0" y="30" width="272" height="84" />
+        </frame>
+      </frame>
+      <frame id="6:531" name="Legal links" x="80" y="263" width="1280" height="18">
+        <text id="6:532" name="© 2026 Gather &amp; Grain. All rights reserved" x="0" y="0" width="628" height="18" />
+        <text id="6:533" name="Privacy Policy     Terms &amp; Conditions     " x="652" y="0" width="628" height="18" />
+      </frame>
+    </frame>
+    <instance id="7:2311" name="Prototype • gather &amp; grain [I6:447;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2313" name="Prototype • Menu [I6:447;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2315" name="Prototype • Offers [I6:447;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2317" name="Prototype • Our Story [I6:447;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2319" name="Prototype • Locations [I6:447;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2321" name="Prototype • Contact [I6:447;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2323" name="Prototype • gather &amp; grain [6:520]" x="80" y="2636" width="272" height="44" />
+    <instance id="7:2325" name="Prototype • Footer — Menu [6:524]" x="416" y="2666" width="272" height="21" />
+    <instance id="7:2327" name="Prototype • Footer — Offers [6:524]" x="416" y="2687" width="272" height="21" />
+    <instance id="7:2329" name="Prototype • Footer — Locations [6:524]" x="416" y="2708" width="272" height="21" />
+    <instance id="7:2331" name="Prototype • Footer — Our Story [6:524]" x="416" y="2729" width="272" height="21" />
+    <instance id="7:2333" name="Prototype • Footer — Contact [6:524]" x="416" y="2750" width="272" height="21" />
+    <instance id="7:2335" name="Prototype • Order online  ↗ [I6:447;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2337" name="Prototype • Find your neighborhood  ↗ [6:463]" x="80" y="557" width="219" height="48" />
+    <instance id="7:2339" name="Prototype • Find a Gather &amp; Grain  ↗ [6:515]" x="1171" y="2406" width="205" height="48" />
+    <instance id="7:2341" name="Prototype • Food specialty — Menu [6:494]" x="80" y="1920" width="302" height="304" />
+    <instance id="7:2343" name="Prototype • Food specialty — Menu [6:498]" x="406" y="1920" width="302" height="304" />
+    <instance id="7:2345" name="Prototype • Food specialty — Menu [6:502]" x="732" y="1920" width="302" height="304" />
+    <instance id="7:2347" name="Prototype • Food specialty — Menu [6:506]" x="1058" y="1920" width="302" height="304" />
+  </frame>
+  <frame id="3:9" name="Desktop 6 — Contact" x="10805" y="1192" width="1440" height="2675">
+    <instance id="6:645" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="6:656" name="Contact hero" x="0" y="96" width="1440" height="422">
+      <text id="6:657" name="WE’RE ALWAYS HAPPY TO HEAR FROM YOU" x="80" y="80" width="1280" height="21" />
+      <text id="6:658" name="Say hello.
+Make our day." x="80" y="125" width="1280" height="166" />
+      <text id="6:659" name="A question, a kind word, or a big idea for yo" x="80" y="315" width="1280" height="27" />
+    </frame>
+    <frame id="6:660" name="Get in touch" x="0" y="518" width="1440" height="923">
+      <frame id="6:661" name="Contact details" x="80" y="80" width="420" height="633">
+        <text id="6:662" name="Good conversation
+starts here." x="0" y="0" width="420" height="110" />
+        <text id="6:663" name="Our small team usually replies within two bus" x="0" y="142" width="420" height="81" />
+        <frame id="6:664" name="GENERAL ENQUIRIES" x="0" y="255" width="420" height="87">
+          <text id="6:665" name="GENERAL ENQUIRIES" x="0" y="0" width="420" height="21" />
+          <text id="6:666" name="hello@gatherandgrain.example
+(555) 010-2020" x="0" y="33" width="420" height="54" />
+        </frame>
+        <frame id="6:667" name="COME ON OVER" x="0" y="374" width="420" height="87">
+          <text id="6:668" name="COME ON OVER" x="0" y="0" width="420" height="21" />
+          <text id="6:669" name="123 Market Street
+Brookside, CA 90000" x="0" y="33" width="420" height="54" />
+        </frame>
+        <frame id="6:670" name="OUR DOORS ARE OPEN" x="0" y="493" width="420" height="87">
+          <text id="6:671" name="OUR DOORS ARE OPEN" x="0" y="0" width="420" height="21" />
+          <text id="6:672" name="Monday–Friday  7am–9pm
+Saturday–Sunday  8am–1" x="0" y="33" width="420" height="54" />
+        </frame>
+        <text id="6:673" name="Instagram ↗    Facebook ↗    TikTok ↗" x="0" y="612" width="420" height="21" />
+      </frame>
+      <frame id="6:674" name="Contact form" x="564" y="80" width="796" height="763">
+        <text id="6:675" name="Drop us a note." x="32" y="32" width="732" height="41" />
+        <text id="6:676" name="Fields marked * are required." x="32" y="97" width="732" height="21" />
+        <frame id="6:677" name="Name fields" x="32" y="142" width="732" height="76">
+          <instance id="6:678" name="Field" x="0" y="0" width="358" height="76" />
+          <instance id="6:681" name="Field" x="374" y="0" width="358" height="76" />
+        </frame>
+        <instance id="6:684" name="Field" x="32" y="242" width="732" height="76" />
+        <instance id="6:687" name="Field" x="32" y="342" width="732" height="76" />
+        <frame id="6:690" name="Message field" x="32" y="442" width="732" height="172">
+          <text id="6:691" name="Your message *" x="16" y="16" width="700" height="21" />
+          <text id="6:692" name="Tell us a little more…" x="16" y="49" width="700" height="27" />
+        </frame>
+        <text id="6:693" name="□  I agree to the Privacy Policy and consent " x="32" y="638" width="732" height="21" />
+        <instance id="6:694" name="Button" x="32" y="683" width="191" height="48" />
+      </frame>
+    </frame>
+    <frame id="6:696" name="Helpful answers" x="0" y="1441" width="1440" height="468">
+      <frame id="6:697" name="FAQ heading" x="80" y="80" width="1280" height="55">
+        <text id="6:698" name="A few quick answers." x="0" y="0" width="449" height="55" />
+        <instance id="6:699" name="Button" x="1137" y="0" width="143" height="48" />
+      </frame>
+      <frame id="6:701" name="Contact FAQ cards" x="80" y="175" width="1280" height="213">
+        <frame id="6:702" name="Can you help with a group order?" x="0" y="0" width="410.6666564941406" height="213">
+          <text id="6:703" name="Can you help with a group order?" x="28" y="28" width="354.6666564941406" height="56" />
+          <text id="6:704" name="Absolutely. Tell us your date, group size, an" x="28" y="104" width="354.6666564941406" height="81" />
+        </frame>
+        <frame id="6:705" name="Do you cater for dietary needs?" x="434.6666564941406" y="0" width="410.66668701171875" height="185">
+          <text id="6:706" name="Do you cater for dietary needs?" x="28" y="28" width="354.66668701171875" height="28" />
+          <text id="6:707" name="We offer plant-based and vegetarian options. " x="28" y="76" width="354.66668701171875" height="81" />
+        </frame>
+        <frame id="6:708" name="Can I update an existing order?" x="869.3333740234375" y="0" width="410.66668701171875" height="185">
+          <text id="6:709" name="Can I update an existing order?" x="28" y="28" width="354.66668701171875" height="28" />
+          <text id="6:710" name="Call your chosen location as soon as possible" x="28" y="76" width="354.66668701171875" height="81" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:711" name="Come together invitation" x="0" y="1909" width="1440" height="351">
+      <text id="6:712" name="THERE’S ALWAYS A SEAT FOR YOU" x="606" y="64" width="228" height="21" />
+      <text id="6:713" name="Better in person? Pop by." x="452" y="109" width="536" height="55" />
+      <text id="6:714" name="Fresh coffee, familiar faces, and something d" x="454" y="188" width="532" height="27" />
+      <instance id="6:715" name="Button" x="590" y="239" width="260" height="48" />
+    </frame>
+    <frame id="6:717" name="Footer" x="0" y="2260" width="1440" height="415">
+      <frame id="6:718" name="Footer columns" x="80" y="80" width="1280" height="186">
+        <frame id="6:719" name="Brand signoff" x="0" y="0" width="320" height="92">
+          <text id="6:720" name="gather &amp; grain" x="0" y="0" width="320" height="41" />
+          <text id="6:721" name="Good food. Better together." x="0" y="65" width="320" height="27" />
+        </frame>
+        <frame id="6:722" name="Explore" x="496.33331298828125" y="0" width="68" height="186">
+          <text id="6:723" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="6:724" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="6:725" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="6:726" name="Locations" x="0" y="99" width="68" height="21" />
+          <text id="6:727" name="Our Story" x="0" y="132" width="66" height="21" />
+          <text id="6:728" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="6:729" name="Visit" x="740.6666259765625" y="0" width="147" height="153">
+          <text id="6:730" name="VISIT" x="0" y="0" width="35" height="21" />
+          <text id="6:731" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="6:732" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="6:733" name="Mon–Fri 7am–9pm" x="0" y="99" width="130" height="21" />
+          <text id="6:734" name="Sat–Sun 8am–10pm" x="0" y="132" width="139" height="21" />
+        </frame>
+        <frame id="6:735" name="Say hello" x="1064" y="0" width="216" height="153">
+          <text id="6:736" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="6:737" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="6:738" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="6:739" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+          <text id="6:740" name="TikTok ↗" x="0" y="132" width="57" height="21" />
+        </frame>
+      </frame>
+      <frame id="6:741" name="Legal row" x="80" y="314" width="1280" height="21">
+        <text id="6:742" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="6:743" name="Privacy Policy    Terms &amp; Conditions    Acces" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2349" name="Prototype • gather &amp; grain [I6:645;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2351" name="Prototype • Menu [I6:645;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2353" name="Prototype • Offers [I6:645;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2355" name="Prototype • Our Story [I6:645;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2357" name="Prototype • Locations [I6:645;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2359" name="Prototype • Contact [I6:645;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2361" name="Prototype • gather &amp; grain [6:720]" x="80" y="2340" width="320" height="41" />
+    <instance id="7:2363" name="Prototype • Menu [6:724]" x="573.8330078125" y="2365.5" width="44" height="36" />
+    <instance id="7:2365" name="Prototype • Offers [6:725]" x="575.8330078125" y="2398.5" width="44" height="36" />
+    <instance id="7:2367" name="Prototype • Locations [6:726]" x="576.3330078125" y="2431.5" width="68" height="36" />
+    <instance id="7:2369" name="Prototype • Our Story [6:727]" x="576.3330078125" y="2464.5" width="66" height="36" />
+    <instance id="7:2371" name="Prototype • Contact [6:728]" x="576.3330078125" y="2497.5" width="57" height="36" />
+    <instance id="7:2373" name="Prototype • 123 Market Street [6:731]" x="820.6669921875" y="2365.5" width="120" height="36" />
+    <instance id="7:2375" name="Prototype • Brookside, CA 90000 [6:732]" x="820.6669921875" y="2398.5" width="147" height="36" />
+    <instance id="7:2377" name="Prototype • hello@gatherandgrain.example [6:737]" x="1144" y="2365.5" width="216" height="36" />
+    <instance id="7:2379" name="Prototype • Order online  ↗ [I6:645;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2381" name="Prototype • Send your message  ↗ [6:694]" x="596" y="1281" width="191" height="48" />
+    <instance id="7:2383" name="Prototype • See all FAQs  ↗ [6:699]" x="1217" y="1521" width="143" height="48" />
+    <instance id="7:2385" name="Prototype • Find your local Gather &amp; Grain  ↗ [6:715]" x="590" y="2148" width="260" height="48" />
+    <instance id="7:2387" name="Prototype • Helpful answer [6:702]" x="80" y="1616" width="410.6666564941406" height="213" />
+    <instance id="7:2389" name="Prototype • Helpful answer [6:705]" x="514.6669921875" y="1616" width="410.66668701171875" height="185" />
+    <instance id="7:2391" name="Prototype • Helpful answer [6:708]" x="949.3330078125" y="1616" width="410.66668701171875" height="185" />
+  </frame>
+  <frame id="3:10" name="Desktop 7 — Catering" x="12365" y="1192" width="1440" height="2994">
+    <instance id="6:997" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="6:1008" name="Catering hero" x="0" y="96" width="1440" height="670">
+      <frame id="6:1009" name="Catering introduction" x="80" y="139" width="608" height="392">
+        <text id="6:1010" name="MORE PEOPLE. MORE GOOD FOOD." x="0" y="0" width="608" height="18" />
+        <text id="6:1011" name="Bring everyone
+to the table." x="0" y="42" width="608" height="156" />
+        <text id="6:1012" name="From a team lunch to a birthday with your " x="0" y="222" width="608" height="54" />
+        <frame id="6:1013" name="Catering hero actions" x="0" y="300" width="608" height="48">
+          <instance id="6:1014" name="Button" x="0" y="0" width="189" height="48" />
+          <instance id="6:1016" name="Button" x="201" y="0" width="178" height="48" />
+        </frame>
+        <text id="6:1018" name="10+ guests  •  Pickup or local delivery  •" x="0" y="372" width="608" height="20" />
+      </frame>
+      <frame id="6:1019" name="Pizza for the whole table" x="752" y="80" width="608" height="510" />
+    </frame>
+    <frame id="6:1020" name="Catering packages" x="0" y="766" width="1440" height="823">
+      <text id="6:1021" name="A LITTLE OF WHAT EVERYONE LOVES" x="80" y="80" width="1280" height="18" />
+      <text id="6:1022" name="Big on flavor. Easy to choose." x="80" y="130" width="1280" height="55" />
+      <text id="6:1023" name="Start with a crowd-pleaser, then make it y" x="80" y="217" width="1280" height="27" />
+      <frame id="6:1024" name="Package cards" x="80" y="276" width="1280" height="415">
+        <frame id="6:1025" name="Morning company" x="0" y="0" width="410.6666564941406" height="415">
+          <text id="6:1026" name="SERVES 10" x="32" y="32" width="346.6666564941406" height="18" />
+          <text id="6:1027" name="Morning company" x="32" y="74" width="346.6666564941406" height="37" />
+          <text id="6:1028" name="$95" x="32" y="135" width="346.6666564941406" height="48" />
+          <text id="6:1029" name="12 freshly baked pastries
+10 cups of house" x="32" y="207" width="346.6666564941406" height="104" />
+          <instance id="6:1030" name="Button" x="32" y="335" width="200" height="48" />
+        </frame>
+        <frame id="6:1032" name="The lunch table" x="434.6666564941406" y="0" width="410.66668701171875" height="415">
+          <text id="6:1033" name="SERVES 10" x="32" y="32" width="346.66668701171875" height="18" />
+          <text id="6:1034" name="The lunch table" x="32" y="74" width="346.66668701171875" height="37" />
+          <text id="6:1035" name="$165" x="32" y="135" width="346.66668701171875" height="48" />
+          <text id="6:1036" name="10 garden or house burgers
+A generous tray" x="32" y="207" width="346.66668701171875" height="104" />
+          <instance id="6:1037" name="Button" x="32" y="335" width="200" height="48" />
+        </frame>
+        <frame id="6:1039" name="Pizza &amp; good people" x="869.3333740234375" y="0" width="410.66668701171875" height="415">
+          <text id="6:1040" name="SERVES 10" x="32" y="32" width="346.66668701171875" height="18" />
+          <text id="6:1041" name="Pizza &amp; good people" x="32" y="74" width="346.66668701171875" height="37" />
+          <text id="6:1042" name="$145" x="32" y="135" width="346.66668701171875" height="48" />
+          <text id="6:1043" name="4 large pizzas, your choice
+Two fresh seas" x="32" y="207" width="346.66668701171875" height="104" />
+          <instance id="6:1044" name="Button" x="32" y="335" width="200" height="48" />
+        </frame>
+      </frame>
+      <text id="6:1046" name="Package prices exclude tax and delivery. M" x="80" y="723" width="1280" height="20" />
+    </frame>
+    <frame id="6:1047" name="How catering works" x="0" y="1589" width="1440" height="458">
+      <text id="6:1048" name="YOU BRING THE PEOPLE. WE’LL BRING THE FOOD" x="80" y="80" width="1280" height="18" />
+      <text id="6:1049" name="Three simple steps to a great gathering." x="80" y="130" width="1280" height="55" />
+      <frame id="6:1050" name="Planning steps" x="80" y="217" width="1280" height="161">
+        <frame id="6:1051" name="Tell us what’s happening" x="0" y="0" width="394.6666564941406" height="161">
+          <text id="6:1052" name="01" x="0" y="0" width="394.6666564941406" height="37" />
+          <text id="6:1053" name="Tell us what’s happening" x="0" y="57" width="394.6666564941406" height="32" />
+          <text id="6:1054" name="Share your date, guest count, and the kind" x="0" y="109" width="394.6666564941406" height="52" />
+        </frame>
+        <frame id="6:1055" name="Make the menu yours" x="442.6666564941406" y="0" width="394.66668701171875" height="161">
+          <text id="6:1056" name="02" x="0" y="0" width="394.66668701171875" height="37" />
+          <text id="6:1057" name="Make the menu yours" x="0" y="57" width="394.66668701171875" height="32" />
+          <text id="6:1058" name="We’ll help you choose packages, adjust por" x="0" y="109" width="394.66668701171875" height="52" />
+        </frame>
+        <frame id="6:1059" name="Enjoy the good company" x="885.3333740234375" y="0" width="394.66668701171875" height="161">
+          <text id="6:1060" name="03" x="0" y="0" width="394.66668701171875" height="37" />
+          <text id="6:1061" name="Enjoy the good company" x="0" y="57" width="394.66668701171875" height="32" />
+          <text id="6:1062" name="Collect everything ready to serve, or ask " x="0" y="109" width="394.66668701171875" height="52" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:1063" name="Catering inquiry" x="0" y="2047" width="1440" height="586">
+      <frame id="6:1064" name="Inquiry introduction" x="80" y="80" width="600" height="326">
+        <text id="6:1065" name="LET’S MAKE IT A GATHERING" x="0" y="0" width="600" height="18" />
+        <text id="6:1066" name="Something worth
+getting together for." x="0" y="42" width="600" height="110" />
+        <text id="6:1067" name="Tell us a little about your plans. Our tea" x="0" y="176" width="600" height="54" />
+        <text id="6:1068" name="Prefer a conversation?
+(555) 010-2020
+hell" x="0" y="254" width="600" height="72" />
+      </frame>
+      <frame id="6:1069" name="Catering inquiry form" x="760" y="80" width="600" height="426">
+        <frame id="6:1070" name="Name and email" x="0" y="0" width="600" height="76">
+          <instance id="6:1071" name="Field" x="0" y="0" width="292" height="76" />
+          <instance id="6:1074" name="Field" x="308" y="0" width="292" height="76" />
+        </frame>
+        <frame id="6:1077" name="Date and guests" x="0" y="92" width="600" height="76">
+          <instance id="6:1078" name="Field" x="0" y="0" width="292" height="76" />
+          <instance id="6:1081" name="Field" x="308" y="0" width="292" height="76" />
+        </frame>
+        <frame id="6:1084" name="Event notes field" x="0" y="184" width="600" height="144">
+          <text id="6:1085" name="TELL US ABOUT YOUR GATHERING" x="16" y="16" width="568" height="17" />
+          <text id="6:1086" name="Occasion, location, favorite foods, or die" x="16" y="41" width="568" height="24" />
+        </frame>
+        <text id="6:1087" name="By sending this inquiry, you agree to our " x="0" y="344" width="600" height="18" />
+        <instance id="6:1088" name="Button" x="0" y="378" width="203" height="48" />
+      </frame>
+    </frame>
+    <frame id="6:1090" name="Footer" x="0" y="2633" width="1440" height="361">
+      <frame id="6:1091" name="Footer columns" x="80" y="80" width="1280" height="135">
+        <frame id="6:1092" name="Brand sign-off" x="0" y="0" width="272" height="81">
+          <text id="6:1093" name="gather &amp; grain" x="0" y="0" width="272" height="44" />
+          <text id="6:1094" name="Good food. Better together." x="0" y="60" width="272" height="21" />
+        </frame>
+        <frame id="6:1095" name="Explore" x="336" y="0" width="272" height="135">
+          <text id="6:1096" name="EXPLORE" x="0" y="0" width="272" height="18" />
+          <text id="6:1097" name="Menu
+Offers
+Locations
+Our Story
+Contact" x="0" y="30" width="272" height="105" />
+        </frame>
+        <frame id="6:1098" name="Visit" x="672" y="0" width="272" height="114">
+          <text id="6:1099" name="VISIT" x="0" y="0" width="272" height="18" />
+          <text id="6:1100" name="123 Market Street
+Brookside, CA 90000
+Mon–" x="0" y="30" width="272" height="84" />
+        </frame>
+        <frame id="6:1101" name="Say hello" x="1008" y="0" width="272" height="114">
+          <text id="6:1102" name="SAY HELLO" x="0" y="0" width="272" height="18" />
+          <text id="6:1103" name="hello@gatherandgrain.example
+(555) 010-202" x="0" y="30" width="272" height="84" />
+        </frame>
+      </frame>
+      <frame id="6:1104" name="Legal links" x="80" y="263" width="1280" height="18">
+        <text id="6:1105" name="© 2026 Gather &amp; Grain. All rights reserved" x="0" y="0" width="628" height="18" />
+        <text id="6:1106" name="Privacy Policy     Terms &amp; Conditions     " x="652" y="0" width="628" height="18" />
+      </frame>
+    </frame>
+    <instance id="7:2393" name="Prototype • gather &amp; grain [I6:997;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2395" name="Prototype • Menu [I6:997;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2397" name="Prototype • Offers [I6:997;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2399" name="Prototype • Our Story [I6:997;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2401" name="Prototype • Locations [I6:997;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2403" name="Prototype • Contact [I6:997;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2405" name="Prototype • gather &amp; grain [6:1093]" x="80" y="2713" width="272" height="44" />
+    <instance id="7:2407" name="Prototype • Footer — Menu [6:1097]" x="416" y="2743" width="272" height="21" />
+    <instance id="7:2409" name="Prototype • Footer — Offers [6:1097]" x="416" y="2764" width="272" height="21" />
+    <instance id="7:2411" name="Prototype • Footer — Locations [6:1097]" x="416" y="2785" width="272" height="21" />
+    <instance id="7:2413" name="Prototype • Footer — Our Story [6:1097]" x="416" y="2806" width="272" height="21" />
+    <instance id="7:2415" name="Prototype • Footer — Contact [6:1097]" x="416" y="2827" width="272" height="21" />
+    <instance id="7:2417" name="Prototype • Order online  ↗ [I6:997;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2419" name="Prototype • Plan your gathering  ↗ [6:1014]" x="80" y="535" width="189" height="48" />
+    <instance id="7:2421" name="Prototype • Explore packages  ↗ [6:1016]" x="281" y="535" width="178" height="48" />
+    <instance id="7:2423" name="Prototype • Choose this package  ↗ [6:1030]" x="112" y="1377" width="200" height="48" />
+    <instance id="7:2425" name="Prototype • Choose this package  ↗ [6:1037]" x="546.6669921875" y="1377" width="200" height="48" />
+    <instance id="7:2427" name="Prototype • Choose this package  ↗ [6:1044]" x="981.3330078125" y="1377" width="200" height="48" />
+    <instance id="7:2429" name="Prototype • Send catering inquiry  ↗ [6:1088]" x="760" y="2505" width="203" height="48" />
+  </frame>
+  <frame id="3:11" name="Desktop 8 — FAQs" x="13925" y="1192" width="1440" height="2949">
+    <instance id="6:1107" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="6:1118" name="FAQ hero" x="0" y="96" width="1440" height="509">
+      <text id="6:1119" name="A LITTLE HELP, BEFORE YOU GATHER" x="80" y="80" width="1280" height="18" />
+      <text id="6:1120" name="Good questions.
+Straightforward answers." x="80" y="122" width="1280" height="156" />
+      <text id="6:1121" name="From your first order to your next visit, " x="80" y="302" width="1280" height="27" />
+      <frame id="6:1122" name="FAQ search" x="80" y="353" width="780" height="76">
+        <instance id="6:1123" name="Field" x="0" y="0" width="655" height="76" />
+        <instance id="6:1126" name="Button" x="671" y="14" width="109" height="48" />
+      </frame>
+    </frame>
+    <frame id="6:1128" name="Frequently asked questions" x="0" y="605" width="1440" height="1723">
+      <frame id="6:1129" name="FAQ topic navigation" x="80" y="80" width="260" height="298">
+        <text id="6:1130" name="FIND YOUR ANSWER" x="0" y="0" width="260" height="18" />
+        <instance id="6:1131" name="Button" x="0" y="34" width="183" height="48" />
+        <instance id="6:1133" name="Button" x="0" y="98" width="204" height="48" />
+        <instance id="6:1135" name="Button" x="0" y="162" width="131" height="48" />
+        <text id="6:1137" name="Can’t find what you need?
+We’re happy to h" x="0" y="226" width="260" height="72" />
+      </frame>
+      <frame id="6:1138" name="FAQ answers" x="404" y="80" width="956" height="1563">
+        <frame id="6:1139" name="Ordering and pickup answers" x="0" y="0" width="956" height="551">
+          <text id="6:1140" name="Ordering &amp; pickup" x="0" y="0" width="956" height="41" />
+          <frame id="6:1141" name="How do I place an order?" x="0" y="57" width="956" height="154">
+            <text id="6:1142" name="How do I place an order?" x="28" y="28" width="900" height="30" />
+            <text id="6:1143" name="Choose Order Online, select your nearest G" x="28" y="74" width="900" height="52" />
+          </frame>
+          <frame id="6:1144" name="Can I change or cancel my order?" x="0" y="227" width="956" height="154">
+            <text id="6:1145" name="Can I change or cancel my order?" x="28" y="28" width="900" height="30" />
+            <text id="6:1146" name="Please call the location shown in your ord" x="28" y="74" width="900" height="52" />
+          </frame>
+          <frame id="6:1147" name="Do you offer catering for groups?" x="0" y="397" width="956" height="154">
+            <text id="6:1148" name="Do you offer catering for groups?" x="28" y="28" width="900" height="30" />
+            <text id="6:1149" name="Yes. Our catering packages serve 10 or mor" x="28" y="74" width="900" height="52" />
+          </frame>
+        </frame>
+        <frame id="6:1150" name="Food and dietary answers" x="0" y="591" width="956" height="551">
+          <text id="6:1151" name="Food &amp; dietary needs" x="0" y="0" width="956" height="41" />
+          <frame id="6:1152" name="Are there vegetarian or plant-based options?" x="0" y="57" width="956" height="154">
+            <text id="6:1153" name="Are there vegetarian or plant-based option" x="28" y="28" width="900" height="30" />
+            <text id="6:1154" name="Absolutely. Look for the Plant-based and V" x="28" y="74" width="900" height="52" />
+          </frame>
+          <frame id="6:1155" name="Where can I find allergen information?" x="0" y="227" width="956" height="154">
+            <text id="6:1156" name="Where can I find allergen information?" x="28" y="28" width="900" height="30" />
+            <text id="6:1157" name="Please ask our team before ordering, espec" x="28" y="74" width="900" height="52" />
+          </frame>
+          <frame id="6:1158" name="Does the menu change with the seasons?" x="0" y="397" width="956" height="154">
+            <text id="6:1159" name="Does the menu change with the seasons?" x="28" y="28" width="900" height="30" />
+            <text id="6:1160" name="We keep the favorites you come back for an" x="28" y="74" width="900" height="52" />
+          </frame>
+        </frame>
+        <frame id="6:1161" name="Visit answers" x="0" y="1182" width="956" height="381">
+          <text id="6:1162" name="Visiting us" x="0" y="0" width="956" height="41" />
+          <frame id="6:1163" name="What are your opening hours?" x="0" y="57" width="956" height="154">
+            <text id="6:1164" name="What are your opening hours?" x="28" y="28" width="900" height="30" />
+            <text id="6:1165" name="Our Market Street location is open Monday–" x="28" y="74" width="900" height="52" />
+          </frame>
+          <frame id="6:1166" name="Do I need a reservation?" x="0" y="227" width="956" height="154">
+            <text id="6:1167" name="Do I need a reservation?" x="28" y="28" width="900" height="30" />
+            <text id="6:1168" name="Most visits are walk-in, so drop by whenev" x="28" y="74" width="900" height="52" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:1169" name="Still need a hand" x="0" y="2328" width="1440" height="260">
+      <frame id="6:1170" name="Contact invitation" x="64" y="64" width="1103" height="132">
+        <text id="6:1171" name="A REAL PERSON IS HAPPY TO HELP" x="0" y="0" width="1103" height="18" />
+        <text id="6:1172" name="Still have a question?" x="0" y="34" width="1103" height="55" />
+        <text id="6:1173" name="Write to hello@gatherandgrain.example or c" x="0" y="105" width="1103" height="27" />
+      </frame>
+      <instance id="6:1174" name="Button" x="1231" y="106" width="145" height="48" />
+    </frame>
+    <frame id="6:1176" name="Footer" x="0" y="2588" width="1440" height="361">
+      <frame id="6:1177" name="Footer columns" x="80" y="80" width="1280" height="135">
+        <frame id="6:1178" name="Brand sign-off" x="0" y="0" width="272" height="81">
+          <text id="6:1179" name="gather &amp; grain" x="0" y="0" width="272" height="44" />
+          <text id="6:1180" name="Good food. Better together." x="0" y="60" width="272" height="21" />
+        </frame>
+        <frame id="6:1181" name="Explore" x="336" y="0" width="272" height="135">
+          <text id="6:1182" name="EXPLORE" x="0" y="0" width="272" height="18" />
+          <text id="6:1183" name="Menu
+Offers
+Locations
+Our Story
+Contact" x="0" y="30" width="272" height="105" />
+        </frame>
+        <frame id="6:1184" name="Visit" x="672" y="0" width="272" height="114">
+          <text id="6:1185" name="VISIT" x="0" y="0" width="272" height="18" />
+          <text id="6:1186" name="123 Market Street
+Brookside, CA 90000
+Mon–" x="0" y="30" width="272" height="84" />
+        </frame>
+        <frame id="6:1187" name="Say hello" x="1008" y="0" width="272" height="114">
+          <text id="6:1188" name="SAY HELLO" x="0" y="0" width="272" height="18" />
+          <text id="6:1189" name="hello@gatherandgrain.example
+(555) 010-202" x="0" y="30" width="272" height="84" />
+        </frame>
+      </frame>
+      <frame id="6:1190" name="Legal links" x="80" y="263" width="1280" height="18">
+        <text id="6:1191" name="© 2026 Gather &amp; Grain. All rights reserved" x="0" y="0" width="628" height="18" />
+        <text id="6:1192" name="Privacy Policy     Terms &amp; Conditions     " x="652" y="0" width="628" height="18" />
+      </frame>
+    </frame>
+    <instance id="7:2431" name="Prototype • gather &amp; grain [I6:1107;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2433" name="Prototype • Menu [I6:1107;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2435" name="Prototype • Offers [I6:1107;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2437" name="Prototype • Our Story [I6:1107;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2439" name="Prototype • Locations [I6:1107;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2441" name="Prototype • Contact [I6:1107;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2443" name="Prototype • gather &amp; grain [6:1179]" x="80" y="2668" width="272" height="44" />
+    <instance id="7:2445" name="Prototype • Footer — Menu [6:1183]" x="416" y="2698" width="272" height="21" />
+    <instance id="7:2447" name="Prototype • Footer — Offers [6:1183]" x="416" y="2719" width="272" height="21" />
+    <instance id="7:2449" name="Prototype • Footer — Locations [6:1183]" x="416" y="2740" width="272" height="21" />
+    <instance id="7:2451" name="Prototype • Footer — Our Story [6:1183]" x="416" y="2761" width="272" height="21" />
+    <instance id="7:2453" name="Prototype • Footer — Contact [6:1183]" x="416" y="2782" width="272" height="21" />
+    <instance id="7:2455" name="Prototype • Order online  ↗ [I6:1107;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2457" name="Prototype • Search  ↗ [6:1126]" x="751" y="463" width="109" height="48" />
+    <instance id="7:2459" name="Prototype • Ordering &amp; pickup  ↗ [6:1131]" x="80" y="719" width="183" height="48" />
+    <instance id="7:2461" name="Prototype • Food &amp; dietary needs  ↗ [6:1133]" x="80" y="783" width="204" height="48" />
+    <instance id="7:2463" name="Prototype • Visiting us  ↗ [6:1135]" x="80" y="847" width="131" height="48" />
+    <instance id="7:2465" name="Prototype • Get in touch  ↗ [6:1174]" x="1231" y="2434" width="145" height="48" />
+    <instance id="7:2467" name="Prototype • Group catering [6:1147]" x="404" y="1082" width="956" height="154" />
+  </frame>
+  <frame id="3:12" name="Mobile 1 — Home" x="4055" y="1192" width="390" height="7881">
+    <instance id="6:819" name="Navigation" x="0" y="0" width="390" height="71" />
+    <frame id="6:824" name="Hero" x="0" y="71" width="390" height="943">
+      <frame id="6:825" name="Hero split" x="24" y="48" width="342" height="757">
+        <frame id="6:826" name="Hero message" x="0" y="0" width="342" height="441">
+          <text id="6:827" name="YOUR TABLE. YOUR PEOPLE." x="0" y="0" width="342" height="21" />
+          <text id="6:828" name="Good food.
+Better together." x="0" y="45" width="342" height="110" />
+          <text id="6:829" name="From your first coffee to that last " x="0" y="179" width="342" height="81" />
+          <frame id="6:830" name="Hero actions" x="0" y="284" width="342" height="112">
+            <instance id="6:831" name="Button" x="0" y="0" width="342" height="48" />
+            <instance id="6:832" name="Button" x="0" y="64" width="342" height="48" />
+          </frame>
+          <text id="6:833" name="Made fresh daily. Served with a warm" x="0" y="420" width="342" height="21" />
+        </frame>
+        <frame id="6:834" name="Gathering table photograph" x="0" y="457" width="342" height="300" />
+      </frame>
+      <frame id="6:835" name="Hero detail line" x="24" y="837" width="342" height="58">
+        <text id="6:836" name="BURGERS  /  PIZZA  /  SCOOPS  /  COF" x="0" y="0" width="342" height="21" />
+        <text id="6:837" name="A little something for every kind of" x="0" y="37" width="342" height="21" />
+      </frame>
+    </frame>
+    <frame id="6:838" name="Browse categories" x="0" y="1014" width="390" height="562">
+      <text id="6:839" name="What are you craving?" x="24" y="48" width="342" height="82" />
+      <frame id="6:840" name="Category grid" x="24" y="162" width="342" height="352">
+        <instance id="6:841" name="Category card" x="0" y="0" width="342" height="76" />
+        <instance id="6:842" name="Category card" x="0" y="92" width="342" height="76" />
+        <instance id="6:843" name="Category card" x="0" y="184" width="342" height="76" />
+        <instance id="6:844" name="Category card" x="0" y="276" width="342" height="76" />
+      </frame>
+    </frame>
+    <frame id="6:845" name="Featured menu" x="0" y="1576" width="390" height="2185">
+      <frame id="6:846" name="Menu heading row" x="24" y="48" width="342" height="179">
+        <frame id="6:847" name="Menu introduction" x="0" y="0" width="342" height="115">
+          <text id="6:848" name="THE EVERYDAY FAVORITES" x="0" y="0" width="342" height="21" />
+          <text id="6:849" name="Made to make your day." x="0" y="33" width="342" height="82" />
+        </frame>
+        <instance id="6:850" name="Button" x="0" y="131" width="342" height="48" />
+      </frame>
+      <frame id="6:851" name="Featured products" x="24" y="259" width="342" height="1804">
+        <instance id="6:852" name="Product card" x="0" y="0" width="342" height="439" />
+        <instance id="6:853" name="Product card" x="0" y="455" width="342" height="439" />
+        <instance id="6:854" name="Product card" x="0" y="910" width="342" height="439" />
+        <instance id="6:855" name="Product card" x="0" y="1365" width="342" height="439" />
+      </frame>
+      <text id="6:856" name="A little sweet. A little savory. Alw" x="24" y="2095" width="342" height="42" />
+    </frame>
+    <frame id="6:857" name="Seasonal special" x="0" y="3761" width="390" height="741">
+      <frame id="6:858" name="Seasonal split" x="24" y="48" width="342" height="645">
+        <frame id="6:859" name="Pistachio seasonal photograph" x="0" y="0" width="342" height="280" />
+        <frame id="6:860" name="Seasonal message" x="0" y="296" width="342" height="349">
+          <text id="6:861" name="SMALL BATCH. BIG SUMMER ENERGY." x="0" y="0" width="342" height="21" />
+          <text id="6:862" name="Your new pistachio obsession." x="0" y="45" width="342" height="82" />
+          <text id="6:863" name="Meet the season’s sweetest little ri" x="0" y="151" width="342" height="81" />
+          <instance id="6:864" name="Button" x="0" y="256" width="342" height="48" />
+          <text id="6:865" name="From $6.50 • Available for a limited" x="0" y="328" width="342" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:866" name="Find your neighborhood" x="0" y="4502" width="390" height="1094">
+      <frame id="6:867" name="Locator heading" x="24" y="48" width="342" height="271">
+        <frame id="6:868" name="Locator introduction" x="0" y="0" width="342" height="115">
+          <text id="6:869" name="JUST AROUND THE CORNER" x="0" y="0" width="342" height="21" />
+          <text id="6:870" name="Find your neighborhood table." x="0" y="33" width="342" height="82" />
+        </frame>
+        <frame id="6:871" name="Location search" x="0" y="131" width="342" height="140">
+          <instance id="6:872" name="Field" x="0" y="0" width="342" height="76" />
+          <instance id="6:873" name="Button" x="0" y="92" width="342" height="48" />
+        </frame>
+      </frame>
+      <frame id="6:874" name="Map and store" x="24" y="351" width="342" height="695">
+        <frame id="6:875" name="Illustrative neighborhood map" x="0" y="0" width="342" height="345">
+          <text id="6:876" name="EXPLORE BROOKSIDE" x="16" y="16" width="310" height="21" />
+          <frame id="6:877" name="Map streets" x="16" y="53" width="310" height="239">
+            <frame id="6:878" name="NORTH PARK   /   MARKET STREET" x="12" y="24" width="286" height="53">
+              <text id="6:879" name="NORTH PARK   /   MARKET STREET" x="16" y="16" width="254" height="21" />
+            </frame>
+            <frame id="6:880" name="●  Gather &amp; Grain — Market Street" x="12" y="93" width="286" height="53">
+              <text id="6:881" name="●  Gather &amp; Grain — Market Street" x="16" y="16" width="254" height="21" />
+            </frame>
+            <frame id="6:882" name="GARDEN LANE   /   RIVER WALK" x="12" y="162" width="286" height="53">
+              <text id="6:883" name="GARDEN LANE   /   RIVER WALK" x="16" y="16" width="254" height="21" />
+            </frame>
+          </frame>
+          <text id="6:884" name="Map preview • Market Street, Brooksi" x="16" y="308" width="310" height="21" />
+        </frame>
+        <frame id="6:885" name="Market Street location" x="0" y="361" width="342" height="334">
+          <text id="6:886" name="YOUR LOCAL GATHERING SPOT" x="32" y="32" width="278" height="21" />
+          <text id="6:887" name="Market Street" x="32" y="69" width="278" height="41" />
+          <text id="6:888" name="123 Market Street
+Brookside, CA 9000" x="32" y="126" width="278" height="54" />
+          <text id="6:889" name="Mon–Fri  7am–9pm
+Sat–Sun  8am–10pm" x="32" y="196" width="278" height="42" />
+          <instance id="6:890" name="Button" x="32" y="254" width="278" height="48" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="6:891" name="Our story" x="0" y="5596" width="390" height="876">
+      <frame id="6:892" name="Neighborhood café photograph" x="24" y="48" width="342" height="280" />
+      <frame id="6:893" name="Story message" x="24" y="392" width="342" height="436">
+        <text id="6:894" name="A PLACE TO COME TOGETHER" x="0" y="0" width="342" height="21" />
+        <text id="6:895" name="Good company.
+Honest ingredients." x="0" y="45" width="342" height="82" />
+        <text id="6:896" name="We believe the best moments happen a" x="0" y="151" width="342" height="108" />
+        <text id="6:897" name="Thoughtful ingredients, food made wi" x="0" y="283" width="342" height="81" />
+        <instance id="6:898" name="Button" x="0" y="388" width="342" height="48" />
+      </frame>
+    </frame>
+    <frame id="6:899" name="Newsletter" x="0" y="6472" width="390" height="584">
+      <frame id="6:900" name="Newsletter introduction" x="24" y="48" width="342" height="189">
+        <text id="6:901" name="A LITTLE GOODNESS IN YOUR INBOX" x="0" y="0" width="342" height="21" />
+        <text id="6:902" name="Let’s stay in good company." x="0" y="37" width="342" height="82" />
+        <text id="6:903" name="New flavors, local happenings, and l" x="0" y="135" width="342" height="54" />
+      </frame>
+      <frame id="6:904" name="Newsletter form" x="24" y="301" width="342" height="235">
+        <frame id="6:905" name="Email and subscribe" x="0" y="0" width="342" height="140">
+          <instance id="6:906" name="Field" x="0" y="0" width="342" height="76" />
+          <instance id="6:907" name="Button" x="0" y="92" width="342" height="48" />
+        </frame>
+        <text id="6:908" name="By subscribing, you agree to our Pri" x="0" y="156" width="342" height="42" />
+        <text id="6:909" name="Instagram ↗   Facebook ↗   TikTok ↗" x="0" y="214" width="342" height="21" />
+      </frame>
+    </frame>
+    <frame id="6:910" name="Footer" x="0" y="7056" width="390" height="825">
+      <frame id="6:911" name="Footer columns" x="24" y="48" width="342" height="618">
+        <frame id="6:912" name="Footer brand" x="0" y="0" width="342" height="78">
+          <text id="6:913" name="gather &amp; grain" x="0" y="0" width="342" height="41" />
+          <text id="6:914" name="Good food. Better together." x="0" y="57" width="342" height="21" />
+        </frame>
+        <frame id="6:915" name="EXPLORE" x="0" y="94" width="342" height="186">
+          <text id="6:916" name="EXPLORE" x="0" y="0" width="342" height="21" />
+          <text id="6:917" name="Menu" x="0" y="33" width="342" height="21" />
+          <text id="6:918" name="Offers" x="0" y="66" width="342" height="21" />
+          <text id="6:919" name="Locations" x="0" y="99" width="342" height="21" />
+          <text id="6:920" name="Our Story" x="0" y="132" width="342" height="21" />
+          <text id="6:921" name="Contact" x="0" y="165" width="342" height="21" />
+        </frame>
+        <frame id="6:922" name="VISIT US" x="0" y="296" width="342" height="153">
+          <text id="6:923" name="VISIT US" x="0" y="0" width="342" height="21" />
+          <text id="6:924" name="123 Market Street" x="0" y="33" width="342" height="21" />
+          <text id="6:925" name="Brookside, CA 90000" x="0" y="66" width="342" height="21" />
+          <text id="6:926" name="Mon–Fri 7am–9pm" x="0" y="99" width="342" height="21" />
+          <text id="6:927" name="Sat–Sun 8am–10pm" x="0" y="132" width="342" height="21" />
+        </frame>
+        <frame id="6:928" name="SAY HELLO" x="0" y="465" width="342" height="153">
+          <text id="6:929" name="SAY HELLO" x="0" y="0" width="342" height="21" />
+          <text id="6:930" name="hello@gatherandgrain.example" x="0" y="33" width="342" height="21" />
+          <text id="6:931" name="(555) 010-2020" x="0" y="66" width="342" height="21" />
+          <text id="6:932" name="Instagram ↗  Facebook ↗" x="0" y="99" width="342" height="21" />
+          <text id="6:933" name="TikTok ↗" x="0" y="132" width="342" height="21" />
+        </frame>
+      </frame>
+      <frame id="6:934" name="Legal links" x="24" y="698" width="342" height="79">
+        <text id="6:935" name="© 2026 Gather &amp; Grain. All rights re" x="0" y="0" width="342" height="21" />
+        <text id="6:936" name="Privacy Policy    Terms &amp; Conditions" x="0" y="37" width="342" height="42" />
+      </frame>
+    </frame>
+    <instance id="7:2469" name="Prototype • Category card — Ice cream — ↗ [6:841]" x="24" y="1176" width="342" height="76" />
+    <instance id="7:2471" name="Prototype • Category card — Burgers — ↗ [6:842]" x="24" y="1268" width="342" height="76" />
+    <instance id="7:2473" name="Prototype • Category card — Pizza — ↗ [6:843]" x="24" y="1360" width="342" height="76" />
+    <instance id="7:2475" name="Prototype • Category card — Café &amp; bakery — ↗ [6:844]" x="24" y="1452" width="342" height="76" />
+    <instance id="7:2477" name="Prototype • Product card — Plant-based — The garden burger [6:852]" x="24" y="1835" width="342" height="439" />
+    <instance id="7:2479" name="Prototype • Product card — House favorite — Burrata &amp; basil pizza [6:853]" x="24" y="2290" width="342" height="439" />
+    <instance id="7:2481" name="Prototype • Product card — Small batch — Pistachio daydream [6:854]" x="24" y="2745" width="342" height="439" />
+    <instance id="7:2483" name="Prototype • Product card — Freshly baked — Sunday morning bun [6:855]" x="24" y="3200" width="342" height="439" />
+    <instance id="7:2485" name="Prototype • gather &amp; grain [I6:819;4:249]" x="24" y="13.5" width="159" height="44" />
+    <instance id="7:2487" name="Prototype • Order ↗ [I6:819;4:251]" x="280" y="13.5" width="47" height="44" />
+    <instance id="7:2489" name="Prototype • ☰ [I6:819;4:252]" x="332.5" y="13.5" width="44" height="44" />
+    <instance id="7:2491" name="Prototype • Our story  ↗ [I6:898;4:124]" x="156" y="6378" width="78" height="44" />
+    <instance id="7:2493" name="Prototype • gather &amp; grain [6:913]" x="24" y="7108.5" width="342" height="32" />
+    <instance id="7:2495" name="Prototype • Menu [6:917]" x="24" y="7225.5" width="342" height="32" />
+    <instance id="7:2497" name="Prototype • Offers [6:918]" x="24" y="7258.5" width="342" height="32" />
+    <instance id="7:2499" name="Prototype • Locations [6:919]" x="24" y="7291.5" width="342" height="32" />
+    <instance id="7:2501" name="Prototype • Our Story [6:920]" x="24" y="7324.5" width="342" height="32" />
+    <instance id="7:2503" name="Prototype • Contact [6:921]" x="24" y="7357.5" width="342" height="32" />
+    <instance id="7:2505" name="Prototype • 123 Market Street [6:924]" x="24" y="7427.5" width="342" height="32" />
+    <instance id="7:2507" name="Prototype • Brookside, CA 90000 [6:925]" x="24" y="7460.5" width="342" height="32" />
+    <instance id="7:2509" name="Prototype • hello@gatherandgrain.example [6:930]" x="24" y="7596.5" width="342" height="32" />
+    <instance id="7:2511" name="Prototype • Explore the menu  ↗ [6:831]" x="24" y="403" width="342" height="48" />
+    <instance id="7:2513" name="Prototype • Find your local  ↗ [6:832]" x="24" y="467" width="342" height="48" />
+    <instance id="7:2515" name="Prototype • View full menu  ↗ [6:850]" x="24" y="1755" width="342" height="48" />
+    <instance id="7:2517" name="Prototype • Add  + [I6:852;4:182]" x="256" y="2206" width="90" height="48" />
+    <instance id="7:2519" name="Prototype • Add  + [I6:853;4:193]" x="256" y="2661" width="90" height="48" />
+    <instance id="7:2521" name="Prototype • Add  + [I6:854;4:204]" x="256" y="3116" width="90" height="48" />
+    <instance id="7:2523" name="Prototype • Add  + [I6:855;4:215]" x="256" y="3571" width="90" height="48" />
+    <instance id="7:2525" name="Prototype • Try the seasonal scoop  ↗ [6:864]" x="24" y="4361" width="342" height="48" />
+    <instance id="7:2527" name="Prototype • Search  ↗ [6:873]" x="24" y="4773" width="342" height="48" />
+    <instance id="7:2529" name="Prototype • Get directions  ↗ [6:890]" x="56" y="5468" width="278" height="48" />
+    <instance id="7:2531" name="Prototype • Our story  ↗ [6:898]" x="24" y="6376" width="342" height="48" />
+    <instance id="7:2533" name="Prototype • Sign me up  ↗ [6:907]" x="24" y="6865" width="342" height="48" />
+    <instance id="7:2535" name="Prototype • Store search [6:872]" x="24" y="4681" width="342" height="76" />
+  </frame>
+  <frame id="7:415" name="Menu — Burgers selected" x="15405" y="1192" width="1440" height="3080">
+    <instance id="7:416" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="7:417" name="Menu hero" x="0" y="96" width="1440" height="371">
+      <text id="7:418" name="FRESHLY MADE. HAPPILY SHARED." x="80" y="64" width="227" height="21" />
+      <frame id="7:419" name="Menu heading and introduction" x="80" y="109" width="1280" height="198">
+        <frame id="7:420" name="Menu title" x="0" y="16" width="770" height="166">
+          <text id="7:421" name="Find your new
+favorite thing." x="0" y="0" width="770" height="166" />
+        </frame>
+        <frame id="7:422" name="Menu introduction" x="850" y="0" width="430" height="198">
+          <text id="7:423" name="From golden buns and stone-baked slices to s" x="0" y="0" width="430" height="81" />
+          <instance id="7:424" name="Button" x="0" y="105" width="168" height="48" />
+          <text id="7:425" name="Pickup from Market Street  •  Open until 9pm" x="0" y="177" width="430" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="7:426" name="Menu filters" x="0" y="467" width="1440" height="96">
+      <frame id="7:427" name="Category filter tabs" x="80" y="24" width="1280" height="48">
+        <instance id="7:428" name="Button" x="0" y="0" width="124" height="48" />
+        <instance id="7:429" name="Button" x="136" y="0" width="98" height="48" />
+        <instance id="7:430" name="Button" x="246" y="0" width="80" height="48" />
+        <instance id="7:431" name="Button" x="338" y="0" width="114" height="48" />
+        <instance id="7:432" name="Button" x="464" y="0" width="140" height="48" />
+        <instance id="7:433" name="Button" x="616" y="0" width="88" height="48" />
+      </frame>
+    </frame>
+    <frame id="7:434" name="Burgers &amp; stone-baked pizza" x="0" y="563" width="1440" height="604">
+      <frame id="7:435" name="Burgers &amp; stone-baked pizza heading" x="80" y="48" width="1280" height="41">
+        <text id="7:436" name="Burgers &amp; stone-baked pizza" x="0" y="0" width="472" height="41" />
+        <text id="7:437" name="BIG CRAVINGS, SORTED." x="1117" y="10" width="163" height="21" />
+      </frame>
+      <frame id="7:438" name="Burgers &amp; stone-baked pizza product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:439" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:440" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:441" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:442" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:443" name="Scoops &amp; sweet things" x="0" y="1167" width="1440" height="604">
+      <frame id="7:444" name="Scoops &amp; sweet things heading" x="80" y="48" width="1280" height="41">
+        <text id="7:445" name="Scoops &amp; sweet things" x="0" y="0" width="363" height="41" />
+        <text id="7:446" name="SMALL BATCH. BIG SMILES." x="1097" y="10" width="183" height="21" />
+      </frame>
+      <frame id="7:447" name="Scoops &amp; sweet things product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:448" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:449" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:450" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:451" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:452" name="Café favorites" x="0" y="1771" width="1440" height="604">
+      <frame id="7:453" name="Café favorites heading" x="80" y="48" width="1280" height="41">
+        <text id="7:454" name="Café favorites" x="0" y="0" width="222" height="41" />
+        <text id="7:455" name="YOUR EVERYDAY RITUAL." x="1113" y="10" width="167" height="21" />
+      </frame>
+      <frame id="7:456" name="Café favorites product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:457" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:458" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:459" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:460" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:461" name="Dietary and allergen note" x="0" y="2375" width="1440" height="125">
+      <text id="7:462" name="Made for your kind of appetite." x="80" y="32" width="332" height="28" />
+      <text id="7:463" name="Vegetarian and plant-based options are marke" x="80" y="72" width="1280" height="21" />
+    </frame>
+    <frame id="7:464" name="Order call to action" x="0" y="2500" width="1440" height="205">
+      <text id="7:465" name="A good meal is just a few taps away." x="436.5" y="48" width="567" height="41" />
+      <instance id="7:466" name="Button" x="634" y="109" width="172" height="48" />
+    </frame>
+    <frame id="7:467" name="Footer" x="0" y="2705" width="1440" height="375">
+      <frame id="7:468" name="Footer columns" x="80" y="64" width="1280" height="186">
+        <frame id="7:469" name="Brand signature" x="0" y="0" width="238" height="86">
+          <text id="7:470" name="gather &amp; grain" x="0" y="0" width="238" height="41" />
+          <text id="7:471" name="Good food. Better together." x="0" y="65" width="188" height="21" />
+        </frame>
+        <frame id="7:472" name="Explore" x="441.66668701171875" y="0" width="68" height="186">
+          <text id="7:473" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="7:474" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="7:475" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="7:476" name="Our Story" x="0" y="99" width="66" height="21" />
+          <text id="7:477" name="Locations" x="0" y="132" width="68" height="21" />
+          <text id="7:478" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="7:479" name="Visit us" x="713.3333740234375" y="0" width="147" height="153">
+          <text id="7:480" name="VISIT US" x="0" y="0" width="56" height="21" />
+          <text id="7:481" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="7:482" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="7:483" name="Mon–Fri  7am–9pm" x="0" y="99" width="133" height="21" />
+          <text id="7:484" name="Sat–Sun  8am–10pm" x="0" y="132" width="142" height="21" />
+        </frame>
+        <frame id="7:485" name="Say hello" x="1064" y="0" width="216" height="120">
+          <text id="7:486" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="7:487" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="7:488" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="7:489" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+        </frame>
+      </frame>
+      <frame id="7:490" name="Legal links" x="80" y="290" width="1280" height="21">
+        <text id="7:491" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="7:492" name="Privacy Policy    Terms &amp; Conditions    Acce" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2537" name="Prototype • Product card — Plant-based — The garden burger [7:439]" x="80" y="680" width="302" height="439" />
+    <instance id="7:2539" name="Prototype • Product card — Plant-based — The house burger [7:440]" x="406" y="680" width="302" height="439" />
+    <instance id="7:2541" name="Prototype • Product card — House favorite — Burrata &amp; basil pizza [7:441]" x="732" y="680" width="302" height="439" />
+    <instance id="7:2543" name="Prototype • Product card — House favorite — The basil classic [7:442]" x="1058" y="680" width="302" height="439" />
+    <instance id="7:2545" name="Prototype • Product card — Small batch — Pistachio daydream [7:448]" x="80" y="1284" width="302" height="439" />
+    <instance id="7:2547" name="Prototype • Product card — Small batch — A little pistachio [7:449]" x="406" y="1284" width="302" height="439" />
+    <instance id="7:2549" name="Prototype • Product card — Freshly baked — Sunday morning bun [7:450]" x="732" y="1284" width="302" height="439" />
+    <instance id="7:2551" name="Prototype • Product card — Freshly baked — Coffee &amp; a bun [7:451]" x="1058" y="1284" width="302" height="439" />
+    <instance id="7:2553" name="Prototype • Product card — Freshly baked — The slow morning [7:457]" x="80" y="1888" width="302" height="439" />
+    <instance id="7:2555" name="Prototype • Product card — Freshly baked — Cinnamon share box [7:458]" x="406" y="1888" width="302" height="439" />
+    <instance id="7:2557" name="Prototype • Product card — Small batch — Afternoon scoop [7:459]" x="732" y="1888" width="302" height="439" />
+    <instance id="7:2559" name="Prototype • Product card — Plant-based — Lunch at Gather [7:460]" x="1058" y="1888" width="302" height="439" />
+    <instance id="7:2561" name="Prototype • gather &amp; grain [I7:416;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2563" name="Prototype • Menu [I7:416;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2565" name="Prototype • Offers [I7:416;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2567" name="Prototype • Our Story [I7:416;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2569" name="Prototype • Locations [I7:416;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2571" name="Prototype • Contact [I7:416;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2573" name="Prototype • gather &amp; grain [7:470]" x="80" y="2769" width="238" height="41" />
+    <instance id="7:2575" name="Prototype • Menu [7:474]" x="519.1669921875" y="2794.5" width="44" height="36" />
+    <instance id="7:2577" name="Prototype • Offers [7:475]" x="521.1669921875" y="2827.5" width="44" height="36" />
+    <instance id="7:2579" name="Prototype • Our Story [7:476]" x="521.6669921875" y="2860.5" width="66" height="36" />
+    <instance id="7:2581" name="Prototype • Locations [7:477]" x="521.6669921875" y="2893.5" width="68" height="36" />
+    <instance id="7:2583" name="Prototype • Contact [7:478]" x="521.6669921875" y="2926.5" width="57" height="36" />
+    <instance id="7:2585" name="Prototype • 123 Market Street [7:481]" x="793.3330078125" y="2794.5" width="120" height="36" />
+    <instance id="7:2587" name="Prototype • Brookside, CA 90000 [7:482]" x="793.3330078125" y="2827.5" width="147" height="36" />
+    <instance id="7:2589" name="Prototype • hello@gatherandgrain.example [7:487]" x="1144" y="2794.5" width="216" height="36" />
+    <instance id="7:2591" name="Prototype • Order online  ↗ [I7:416;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2593" name="Prototype • Start your order  ↗ [7:424]" x="930" y="310" width="168" height="48" />
+    <instance id="7:2595" name="Prototype • All favorites [7:428]" x="80" y="491" width="124" height="48" />
+    <instance id="7:2597" name="Prototype • Burgers [7:429]" x="216" y="491" width="98" height="48" />
+    <instance id="7:2599" name="Prototype • Pizza [7:430]" x="326" y="491" width="80" height="48" />
+    <instance id="7:2601" name="Prototype • Ice Cream [7:431]" x="418" y="491" width="114" height="48" />
+    <instance id="7:2603" name="Prototype • Café &amp; Bakery [7:432]" x="544" y="491" width="140" height="48" />
+    <instance id="7:2605" name="Prototype • Drinks [7:433]" x="696" y="491" width="88" height="48" />
+    <instance id="7:2607" name="Prototype • Add  + [I7:439;4:182]" x="272" y="1051" width="90" height="48" />
+    <instance id="7:2609" name="Prototype • Add  + [I7:440;4:182]" x="598" y="1051" width="90" height="48" />
+    <instance id="7:2611" name="Prototype • Add  + [I7:441;4:193]" x="924" y="1051" width="90" height="48" />
+    <instance id="7:2613" name="Prototype • Add  + [I7:442;4:193]" x="1250" y="1051" width="90" height="48" />
+    <instance id="7:2615" name="Prototype • Add  + [I7:448;4:204]" x="272" y="1655" width="90" height="48" />
+    <instance id="7:2617" name="Prototype • Add  + [I7:449;4:204]" x="598" y="1655" width="90" height="48" />
+    <instance id="7:2619" name="Prototype • Add  + [I7:450;4:215]" x="924" y="1655" width="90" height="48" />
+    <instance id="7:2621" name="Prototype • Add  + [I7:451;4:215]" x="1250" y="1655" width="90" height="48" />
+    <instance id="7:2623" name="Prototype • Add  + [I7:457;4:215]" x="272" y="2259" width="90" height="48" />
+    <instance id="7:2625" name="Prototype • Add  + [I7:458;4:215]" x="598" y="2259" width="90" height="48" />
+    <instance id="7:2627" name="Prototype • Add  + [I7:459;4:204]" x="924" y="2259" width="90" height="48" />
+    <instance id="7:2629" name="Prototype • Add  + [I7:460;4:182]" x="1250" y="2259" width="90" height="48" />
+    <instance id="7:2631" name="Prototype • Order for pickup  ↗ [7:466]" x="634" y="2609" width="172" height="48" />
+  </frame>
+  <frame id="7:511" name="Menu — Pizza selected" x="16885" y="1192" width="1440" height="3080">
+    <instance id="7:512" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="7:513" name="Menu hero" x="0" y="96" width="1440" height="371">
+      <text id="7:514" name="FRESHLY MADE. HAPPILY SHARED." x="80" y="64" width="227" height="21" />
+      <frame id="7:515" name="Menu heading and introduction" x="80" y="109" width="1280" height="198">
+        <frame id="7:516" name="Menu title" x="0" y="16" width="770" height="166">
+          <text id="7:517" name="Find your new
+favorite thing." x="0" y="0" width="770" height="166" />
+        </frame>
+        <frame id="7:518" name="Menu introduction" x="850" y="0" width="430" height="198">
+          <text id="7:519" name="From golden buns and stone-baked slices to s" x="0" y="0" width="430" height="81" />
+          <instance id="7:520" name="Button" x="0" y="105" width="168" height="48" />
+          <text id="7:521" name="Pickup from Market Street  •  Open until 9pm" x="0" y="177" width="430" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="7:522" name="Menu filters" x="0" y="467" width="1440" height="96">
+      <frame id="7:523" name="Category filter tabs" x="80" y="24" width="1280" height="48">
+        <instance id="7:524" name="Button" x="0" y="0" width="124" height="48" />
+        <instance id="7:525" name="Button" x="136" y="0" width="98" height="48" />
+        <instance id="7:526" name="Button" x="246" y="0" width="80" height="48" />
+        <instance id="7:527" name="Button" x="338" y="0" width="114" height="48" />
+        <instance id="7:528" name="Button" x="464" y="0" width="140" height="48" />
+        <instance id="7:529" name="Button" x="616" y="0" width="88" height="48" />
+      </frame>
+    </frame>
+    <frame id="7:530" name="Burgers &amp; stone-baked pizza" x="0" y="563" width="1440" height="604">
+      <frame id="7:531" name="Burgers &amp; stone-baked pizza heading" x="80" y="48" width="1280" height="41">
+        <text id="7:532" name="Burgers &amp; stone-baked pizza" x="0" y="0" width="472" height="41" />
+        <text id="7:533" name="BIG CRAVINGS, SORTED." x="1117" y="10" width="163" height="21" />
+      </frame>
+      <frame id="7:534" name="Burgers &amp; stone-baked pizza product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:535" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:536" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:537" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:538" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:539" name="Scoops &amp; sweet things" x="0" y="1167" width="1440" height="604">
+      <frame id="7:540" name="Scoops &amp; sweet things heading" x="80" y="48" width="1280" height="41">
+        <text id="7:541" name="Scoops &amp; sweet things" x="0" y="0" width="363" height="41" />
+        <text id="7:542" name="SMALL BATCH. BIG SMILES." x="1097" y="10" width="183" height="21" />
+      </frame>
+      <frame id="7:543" name="Scoops &amp; sweet things product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:544" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:545" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:546" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:547" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:548" name="Café favorites" x="0" y="1771" width="1440" height="604">
+      <frame id="7:549" name="Café favorites heading" x="80" y="48" width="1280" height="41">
+        <text id="7:550" name="Café favorites" x="0" y="0" width="222" height="41" />
+        <text id="7:551" name="YOUR EVERYDAY RITUAL." x="1113" y="10" width="167" height="21" />
+      </frame>
+      <frame id="7:552" name="Café favorites product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:553" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:554" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:555" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:556" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:557" name="Dietary and allergen note" x="0" y="2375" width="1440" height="125">
+      <text id="7:558" name="Made for your kind of appetite." x="80" y="32" width="332" height="28" />
+      <text id="7:559" name="Vegetarian and plant-based options are marke" x="80" y="72" width="1280" height="21" />
+    </frame>
+    <frame id="7:560" name="Order call to action" x="0" y="2500" width="1440" height="205">
+      <text id="7:561" name="A good meal is just a few taps away." x="436.5" y="48" width="567" height="41" />
+      <instance id="7:562" name="Button" x="634" y="109" width="172" height="48" />
+    </frame>
+    <frame id="7:563" name="Footer" x="0" y="2705" width="1440" height="375">
+      <frame id="7:564" name="Footer columns" x="80" y="64" width="1280" height="186">
+        <frame id="7:565" name="Brand signature" x="0" y="0" width="238" height="86">
+          <text id="7:566" name="gather &amp; grain" x="0" y="0" width="238" height="41" />
+          <text id="7:567" name="Good food. Better together." x="0" y="65" width="188" height="21" />
+        </frame>
+        <frame id="7:568" name="Explore" x="441.66668701171875" y="0" width="68" height="186">
+          <text id="7:569" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="7:570" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="7:571" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="7:572" name="Our Story" x="0" y="99" width="66" height="21" />
+          <text id="7:573" name="Locations" x="0" y="132" width="68" height="21" />
+          <text id="7:574" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="7:575" name="Visit us" x="713.3333740234375" y="0" width="147" height="153">
+          <text id="7:576" name="VISIT US" x="0" y="0" width="56" height="21" />
+          <text id="7:577" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="7:578" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="7:579" name="Mon–Fri  7am–9pm" x="0" y="99" width="133" height="21" />
+          <text id="7:580" name="Sat–Sun  8am–10pm" x="0" y="132" width="142" height="21" />
+        </frame>
+        <frame id="7:581" name="Say hello" x="1064" y="0" width="216" height="120">
+          <text id="7:582" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="7:583" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="7:584" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="7:585" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+        </frame>
+      </frame>
+      <frame id="7:586" name="Legal links" x="80" y="290" width="1280" height="21">
+        <text id="7:587" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="7:588" name="Privacy Policy    Terms &amp; Conditions    Acce" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2634" name="Prototype • Product card — Plant-based — The garden burger [7:535]" x="80" y="680" width="302" height="439" />
+    <instance id="7:2636" name="Prototype • Product card — Plant-based — The house burger [7:536]" x="406" y="680" width="302" height="439" />
+    <instance id="7:2638" name="Prototype • Product card — House favorite — Burrata &amp; basil pizza [7:537]" x="732" y="680" width="302" height="439" />
+    <instance id="7:2640" name="Prototype • Product card — House favorite — The basil classic [7:538]" x="1058" y="680" width="302" height="439" />
+    <instance id="7:2642" name="Prototype • Product card — Small batch — Pistachio daydream [7:544]" x="80" y="1284" width="302" height="439" />
+    <instance id="7:2644" name="Prototype • Product card — Small batch — A little pistachio [7:545]" x="406" y="1284" width="302" height="439" />
+    <instance id="7:2646" name="Prototype • Product card — Freshly baked — Sunday morning bun [7:546]" x="732" y="1284" width="302" height="439" />
+    <instance id="7:2648" name="Prototype • Product card — Freshly baked — Coffee &amp; a bun [7:547]" x="1058" y="1284" width="302" height="439" />
+    <instance id="7:2650" name="Prototype • Product card — Freshly baked — The slow morning [7:553]" x="80" y="1888" width="302" height="439" />
+    <instance id="7:2652" name="Prototype • Product card — Freshly baked — Cinnamon share box [7:554]" x="406" y="1888" width="302" height="439" />
+    <instance id="7:2654" name="Prototype • Product card — Small batch — Afternoon scoop [7:555]" x="732" y="1888" width="302" height="439" />
+    <instance id="7:2656" name="Prototype • Product card — Plant-based — Lunch at Gather [7:556]" x="1058" y="1888" width="302" height="439" />
+    <instance id="7:2658" name="Prototype • gather &amp; grain [I7:512;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2660" name="Prototype • Menu [I7:512;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2662" name="Prototype • Offers [I7:512;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2664" name="Prototype • Our Story [I7:512;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2666" name="Prototype • Locations [I7:512;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2668" name="Prototype • Contact [I7:512;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2670" name="Prototype • gather &amp; grain [7:566]" x="80" y="2769" width="238" height="41" />
+    <instance id="7:2672" name="Prototype • Menu [7:570]" x="519.166015625" y="2794.5" width="44" height="36" />
+    <instance id="7:2674" name="Prototype • Offers [7:571]" x="521.166015625" y="2827.5" width="44" height="36" />
+    <instance id="7:2676" name="Prototype • Our Story [7:572]" x="521.666015625" y="2860.5" width="66" height="36" />
+    <instance id="7:2678" name="Prototype • Locations [7:573]" x="521.666015625" y="2893.5" width="68" height="36" />
+    <instance id="7:2680" name="Prototype • Contact [7:574]" x="521.666015625" y="2926.5" width="57" height="36" />
+    <instance id="7:2682" name="Prototype • 123 Market Street [7:577]" x="793.333984375" y="2794.5" width="120" height="36" />
+    <instance id="7:2684" name="Prototype • Brookside, CA 90000 [7:578]" x="793.333984375" y="2827.5" width="147" height="36" />
+    <instance id="7:2686" name="Prototype • hello@gatherandgrain.example [7:583]" x="1144" y="2794.5" width="216" height="36" />
+    <instance id="7:2688" name="Prototype • Order online  ↗ [I7:512;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2690" name="Prototype • Start your order  ↗ [7:520]" x="930" y="310" width="168" height="48" />
+    <instance id="7:2692" name="Prototype • All favorites [7:524]" x="80" y="491" width="124" height="48" />
+    <instance id="7:2694" name="Prototype • Burgers [7:525]" x="216" y="491" width="98" height="48" />
+    <instance id="7:2696" name="Prototype • Pizza [7:526]" x="326" y="491" width="80" height="48" />
+    <instance id="7:2698" name="Prototype • Ice Cream [7:527]" x="418" y="491" width="114" height="48" />
+    <instance id="7:2700" name="Prototype • Café &amp; Bakery [7:528]" x="544" y="491" width="140" height="48" />
+    <instance id="7:2702" name="Prototype • Drinks [7:529]" x="696" y="491" width="88" height="48" />
+    <instance id="7:2704" name="Prototype • Add  + [I7:535;4:182]" x="272" y="1051" width="90" height="48" />
+    <instance id="7:2706" name="Prototype • Add  + [I7:536;4:182]" x="598" y="1051" width="90" height="48" />
+    <instance id="7:2708" name="Prototype • Add  + [I7:537;4:193]" x="924" y="1051" width="90" height="48" />
+    <instance id="7:2710" name="Prototype • Add  + [I7:538;4:193]" x="1250" y="1051" width="90" height="48" />
+    <instance id="7:2712" name="Prototype • Add  + [I7:544;4:204]" x="272" y="1655" width="90" height="48" />
+    <instance id="7:2714" name="Prototype • Add  + [I7:545;4:204]" x="598" y="1655" width="90" height="48" />
+    <instance id="7:2716" name="Prototype • Add  + [I7:546;4:215]" x="924" y="1655" width="90" height="48" />
+    <instance id="7:2718" name="Prototype • Add  + [I7:547;4:215]" x="1250" y="1655" width="90" height="48" />
+    <instance id="7:2720" name="Prototype • Add  + [I7:553;4:215]" x="272" y="2259" width="90" height="48" />
+    <instance id="7:2722" name="Prototype • Add  + [I7:554;4:215]" x="598" y="2259" width="90" height="48" />
+    <instance id="7:2724" name="Prototype • Add  + [I7:555;4:204]" x="924" y="2259" width="90" height="48" />
+    <instance id="7:2726" name="Prototype • Add  + [I7:556;4:182]" x="1250" y="2259" width="90" height="48" />
+    <instance id="7:2728" name="Prototype • Order for pickup  ↗ [7:562]" x="634" y="2609" width="172" height="48" />
+  </frame>
+  <frame id="7:607" name="Menu — Ice Cream selected" x="18365" y="1192" width="1440" height="3080">
+    <instance id="7:608" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="7:609" name="Menu hero" x="0" y="96" width="1440" height="371">
+      <text id="7:610" name="FRESHLY MADE. HAPPILY SHARED." x="80" y="64" width="227" height="21" />
+      <frame id="7:611" name="Menu heading and introduction" x="80" y="109" width="1280" height="198">
+        <frame id="7:612" name="Menu title" x="0" y="16" width="770" height="166">
+          <text id="7:613" name="Find your new
+favorite thing." x="0" y="0" width="770" height="166" />
+        </frame>
+        <frame id="7:614" name="Menu introduction" x="850" y="0" width="430" height="198">
+          <text id="7:615" name="From golden buns and stone-baked slices to s" x="0" y="0" width="430" height="81" />
+          <instance id="7:616" name="Button" x="0" y="105" width="168" height="48" />
+          <text id="7:617" name="Pickup from Market Street  •  Open until 9pm" x="0" y="177" width="430" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="7:618" name="Menu filters" x="0" y="467" width="1440" height="96">
+      <frame id="7:619" name="Category filter tabs" x="80" y="24" width="1280" height="48">
+        <instance id="7:620" name="Button" x="0" y="0" width="124" height="48" />
+        <instance id="7:621" name="Button" x="136" y="0" width="98" height="48" />
+        <instance id="7:622" name="Button" x="246" y="0" width="80" height="48" />
+        <instance id="7:623" name="Button" x="338" y="0" width="114" height="48" />
+        <instance id="7:624" name="Button" x="464" y="0" width="140" height="48" />
+        <instance id="7:625" name="Button" x="616" y="0" width="88" height="48" />
+      </frame>
+    </frame>
+    <frame id="7:626" name="Burgers &amp; stone-baked pizza" x="0" y="563" width="1440" height="604">
+      <frame id="7:627" name="Burgers &amp; stone-baked pizza heading" x="80" y="48" width="1280" height="41">
+        <text id="7:628" name="Burgers &amp; stone-baked pizza" x="0" y="0" width="472" height="41" />
+        <text id="7:629" name="BIG CRAVINGS, SORTED." x="1117" y="10" width="163" height="21" />
+      </frame>
+      <frame id="7:630" name="Burgers &amp; stone-baked pizza product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:631" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:632" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:633" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:634" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:635" name="Scoops &amp; sweet things" x="0" y="1167" width="1440" height="604">
+      <frame id="7:636" name="Scoops &amp; sweet things heading" x="80" y="48" width="1280" height="41">
+        <text id="7:637" name="Scoops &amp; sweet things" x="0" y="0" width="363" height="41" />
+        <text id="7:638" name="SMALL BATCH. BIG SMILES." x="1097" y="10" width="183" height="21" />
+      </frame>
+      <frame id="7:639" name="Scoops &amp; sweet things product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:640" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:641" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:642" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:643" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:644" name="Café favorites" x="0" y="1771" width="1440" height="604">
+      <frame id="7:645" name="Café favorites heading" x="80" y="48" width="1280" height="41">
+        <text id="7:646" name="Café favorites" x="0" y="0" width="222" height="41" />
+        <text id="7:647" name="YOUR EVERYDAY RITUAL." x="1113" y="10" width="167" height="21" />
+      </frame>
+      <frame id="7:648" name="Café favorites product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:649" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:650" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:651" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:652" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:653" name="Dietary and allergen note" x="0" y="2375" width="1440" height="125">
+      <text id="7:654" name="Made for your kind of appetite." x="80" y="32" width="332" height="28" />
+      <text id="7:655" name="Vegetarian and plant-based options are marke" x="80" y="72" width="1280" height="21" />
+    </frame>
+    <frame id="7:656" name="Order call to action" x="0" y="2500" width="1440" height="205">
+      <text id="7:657" name="A good meal is just a few taps away." x="436.5" y="48" width="567" height="41" />
+      <instance id="7:658" name="Button" x="634" y="109" width="172" height="48" />
+    </frame>
+    <frame id="7:659" name="Footer" x="0" y="2705" width="1440" height="375">
+      <frame id="7:660" name="Footer columns" x="80" y="64" width="1280" height="186">
+        <frame id="7:661" name="Brand signature" x="0" y="0" width="238" height="86">
+          <text id="7:662" name="gather &amp; grain" x="0" y="0" width="238" height="41" />
+          <text id="7:663" name="Good food. Better together." x="0" y="65" width="188" height="21" />
+        </frame>
+        <frame id="7:664" name="Explore" x="441.66668701171875" y="0" width="68" height="186">
+          <text id="7:665" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="7:666" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="7:667" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="7:668" name="Our Story" x="0" y="99" width="66" height="21" />
+          <text id="7:669" name="Locations" x="0" y="132" width="68" height="21" />
+          <text id="7:670" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="7:671" name="Visit us" x="713.3333740234375" y="0" width="147" height="153">
+          <text id="7:672" name="VISIT US" x="0" y="0" width="56" height="21" />
+          <text id="7:673" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="7:674" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="7:675" name="Mon–Fri  7am–9pm" x="0" y="99" width="133" height="21" />
+          <text id="7:676" name="Sat–Sun  8am–10pm" x="0" y="132" width="142" height="21" />
+        </frame>
+        <frame id="7:677" name="Say hello" x="1064" y="0" width="216" height="120">
+          <text id="7:678" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="7:679" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="7:680" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="7:681" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+        </frame>
+      </frame>
+      <frame id="7:682" name="Legal links" x="80" y="290" width="1280" height="21">
+        <text id="7:683" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="7:684" name="Privacy Policy    Terms &amp; Conditions    Acce" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2731" name="Prototype • Product card — Plant-based — The garden burger [7:631]" x="80" y="680" width="302" height="439" />
+    <instance id="7:2733" name="Prototype • Product card — Plant-based — The house burger [7:632]" x="406" y="680" width="302" height="439" />
+    <instance id="7:2735" name="Prototype • Product card — House favorite — Burrata &amp; basil pizza [7:633]" x="732" y="680" width="302" height="439" />
+    <instance id="7:2737" name="Prototype • Product card — House favorite — The basil classic [7:634]" x="1058" y="680" width="302" height="439" />
+    <instance id="7:2739" name="Prototype • Product card — Small batch — Pistachio daydream [7:640]" x="80" y="1284" width="302" height="439" />
+    <instance id="7:2741" name="Prototype • Product card — Small batch — A little pistachio [7:641]" x="406" y="1284" width="302" height="439" />
+    <instance id="7:2743" name="Prototype • Product card — Freshly baked — Sunday morning bun [7:642]" x="732" y="1284" width="302" height="439" />
+    <instance id="7:2745" name="Prototype • Product card — Freshly baked — Coffee &amp; a bun [7:643]" x="1058" y="1284" width="302" height="439" />
+    <instance id="7:2747" name="Prototype • Product card — Freshly baked — The slow morning [7:649]" x="80" y="1888" width="302" height="439" />
+    <instance id="7:2749" name="Prototype • Product card — Freshly baked — Cinnamon share box [7:650]" x="406" y="1888" width="302" height="439" />
+    <instance id="7:2751" name="Prototype • Product card — Small batch — Afternoon scoop [7:651]" x="732" y="1888" width="302" height="439" />
+    <instance id="7:2753" name="Prototype • Product card — Plant-based — Lunch at Gather [7:652]" x="1058" y="1888" width="302" height="439" />
+    <instance id="7:2755" name="Prototype • gather &amp; grain [I7:608;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2757" name="Prototype • Menu [I7:608;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2759" name="Prototype • Offers [I7:608;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2761" name="Prototype • Our Story [I7:608;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2763" name="Prototype • Locations [I7:608;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2765" name="Prototype • Contact [I7:608;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2767" name="Prototype • gather &amp; grain [7:662]" x="80" y="2769" width="238" height="41" />
+    <instance id="7:2769" name="Prototype • Menu [7:666]" x="519.166015625" y="2794.5" width="44" height="36" />
+    <instance id="7:2771" name="Prototype • Offers [7:667]" x="521.166015625" y="2827.5" width="44" height="36" />
+    <instance id="7:2773" name="Prototype • Our Story [7:668]" x="521.666015625" y="2860.5" width="66" height="36" />
+    <instance id="7:2775" name="Prototype • Locations [7:669]" x="521.666015625" y="2893.5" width="68" height="36" />
+    <instance id="7:2777" name="Prototype • Contact [7:670]" x="521.666015625" y="2926.5" width="57" height="36" />
+    <instance id="7:2779" name="Prototype • 123 Market Street [7:673]" x="793.333984375" y="2794.5" width="120" height="36" />
+    <instance id="7:2781" name="Prototype • Brookside, CA 90000 [7:674]" x="793.333984375" y="2827.5" width="147" height="36" />
+    <instance id="7:2783" name="Prototype • hello@gatherandgrain.example [7:679]" x="1144" y="2794.5" width="216" height="36" />
+    <instance id="7:2785" name="Prototype • Order online  ↗ [I7:608;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2787" name="Prototype • Start your order  ↗ [7:616]" x="930" y="310" width="168" height="48" />
+    <instance id="7:2789" name="Prototype • All favorites [7:620]" x="80" y="491" width="124" height="48" />
+    <instance id="7:2791" name="Prototype • Burgers [7:621]" x="216" y="491" width="98" height="48" />
+    <instance id="7:2793" name="Prototype • Pizza [7:622]" x="326" y="491" width="80" height="48" />
+    <instance id="7:2795" name="Prototype • Ice Cream [7:623]" x="418" y="491" width="114" height="48" />
+    <instance id="7:2797" name="Prototype • Café &amp; Bakery [7:624]" x="544" y="491" width="140" height="48" />
+    <instance id="7:2799" name="Prototype • Drinks [7:625]" x="696" y="491" width="88" height="48" />
+    <instance id="7:2801" name="Prototype • Add  + [I7:631;4:182]" x="272" y="1051" width="90" height="48" />
+    <instance id="7:2803" name="Prototype • Add  + [I7:632;4:182]" x="598" y="1051" width="90" height="48" />
+    <instance id="7:2805" name="Prototype • Add  + [I7:633;4:193]" x="924" y="1051" width="90" height="48" />
+    <instance id="7:2807" name="Prototype • Add  + [I7:634;4:193]" x="1250" y="1051" width="90" height="48" />
+    <instance id="7:2809" name="Prototype • Add  + [I7:640;4:204]" x="272" y="1655" width="90" height="48" />
+    <instance id="7:2811" name="Prototype • Add  + [I7:641;4:204]" x="598" y="1655" width="90" height="48" />
+    <instance id="7:2813" name="Prototype • Add  + [I7:642;4:215]" x="924" y="1655" width="90" height="48" />
+    <instance id="7:2815" name="Prototype • Add  + [I7:643;4:215]" x="1250" y="1655" width="90" height="48" />
+    <instance id="7:2817" name="Prototype • Add  + [I7:649;4:215]" x="272" y="2259" width="90" height="48" />
+    <instance id="7:2819" name="Prototype • Add  + [I7:650;4:215]" x="598" y="2259" width="90" height="48" />
+    <instance id="7:2821" name="Prototype • Add  + [I7:651;4:204]" x="924" y="2259" width="90" height="48" />
+    <instance id="7:2823" name="Prototype • Add  + [I7:652;4:182]" x="1250" y="2259" width="90" height="48" />
+    <instance id="7:2825" name="Prototype • Order for pickup  ↗ [7:658]" x="634" y="2609" width="172" height="48" />
+  </frame>
+  <frame id="7:703" name="Menu — Café &amp; Bakery selected" x="19845" y="1192" width="1440" height="3080">
+    <instance id="7:704" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="7:705" name="Menu hero" x="0" y="96" width="1440" height="371">
+      <text id="7:706" name="FRESHLY MADE. HAPPILY SHARED." x="80" y="64" width="227" height="21" />
+      <frame id="7:707" name="Menu heading and introduction" x="80" y="109" width="1280" height="198">
+        <frame id="7:708" name="Menu title" x="0" y="16" width="770" height="166">
+          <text id="7:709" name="Find your new
+favorite thing." x="0" y="0" width="770" height="166" />
+        </frame>
+        <frame id="7:710" name="Menu introduction" x="850" y="0" width="430" height="198">
+          <text id="7:711" name="From golden buns and stone-baked slices to s" x="0" y="0" width="430" height="81" />
+          <instance id="7:712" name="Button" x="0" y="105" width="168" height="48" />
+          <text id="7:713" name="Pickup from Market Street  •  Open until 9pm" x="0" y="177" width="430" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="7:714" name="Menu filters" x="0" y="467" width="1440" height="96">
+      <frame id="7:715" name="Category filter tabs" x="80" y="24" width="1280" height="48">
+        <instance id="7:716" name="Button" x="0" y="0" width="124" height="48" />
+        <instance id="7:717" name="Button" x="136" y="0" width="98" height="48" />
+        <instance id="7:718" name="Button" x="246" y="0" width="80" height="48" />
+        <instance id="7:719" name="Button" x="338" y="0" width="114" height="48" />
+        <instance id="7:720" name="Button" x="464" y="0" width="140" height="48" />
+        <instance id="7:721" name="Button" x="616" y="0" width="88" height="48" />
+      </frame>
+    </frame>
+    <frame id="7:722" name="Burgers &amp; stone-baked pizza" x="0" y="563" width="1440" height="604">
+      <frame id="7:723" name="Burgers &amp; stone-baked pizza heading" x="80" y="48" width="1280" height="41">
+        <text id="7:724" name="Burgers &amp; stone-baked pizza" x="0" y="0" width="472" height="41" />
+        <text id="7:725" name="BIG CRAVINGS, SORTED." x="1117" y="10" width="163" height="21" />
+      </frame>
+      <frame id="7:726" name="Burgers &amp; stone-baked pizza product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:727" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:728" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:729" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:730" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:731" name="Scoops &amp; sweet things" x="0" y="1167" width="1440" height="604">
+      <frame id="7:732" name="Scoops &amp; sweet things heading" x="80" y="48" width="1280" height="41">
+        <text id="7:733" name="Scoops &amp; sweet things" x="0" y="0" width="363" height="41" />
+        <text id="7:734" name="SMALL BATCH. BIG SMILES." x="1097" y="10" width="183" height="21" />
+      </frame>
+      <frame id="7:735" name="Scoops &amp; sweet things product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:736" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:737" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:738" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:739" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:740" name="Café favorites" x="0" y="1771" width="1440" height="604">
+      <frame id="7:741" name="Café favorites heading" x="80" y="48" width="1280" height="41">
+        <text id="7:742" name="Café favorites" x="0" y="0" width="222" height="41" />
+        <text id="7:743" name="YOUR EVERYDAY RITUAL." x="1113" y="10" width="167" height="21" />
+      </frame>
+      <frame id="7:744" name="Café favorites product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:745" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:746" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:747" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:748" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:749" name="Dietary and allergen note" x="0" y="2375" width="1440" height="125">
+      <text id="7:750" name="Made for your kind of appetite." x="80" y="32" width="332" height="28" />
+      <text id="7:751" name="Vegetarian and plant-based options are marke" x="80" y="72" width="1280" height="21" />
+    </frame>
+    <frame id="7:752" name="Order call to action" x="0" y="2500" width="1440" height="205">
+      <text id="7:753" name="A good meal is just a few taps away." x="436.5" y="48" width="567" height="41" />
+      <instance id="7:754" name="Button" x="634" y="109" width="172" height="48" />
+    </frame>
+    <frame id="7:755" name="Footer" x="0" y="2705" width="1440" height="375">
+      <frame id="7:756" name="Footer columns" x="80" y="64" width="1280" height="186">
+        <frame id="7:757" name="Brand signature" x="0" y="0" width="238" height="86">
+          <text id="7:758" name="gather &amp; grain" x="0" y="0" width="238" height="41" />
+          <text id="7:759" name="Good food. Better together." x="0" y="65" width="188" height="21" />
+        </frame>
+        <frame id="7:760" name="Explore" x="441.66668701171875" y="0" width="68" height="186">
+          <text id="7:761" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="7:762" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="7:763" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="7:764" name="Our Story" x="0" y="99" width="66" height="21" />
+          <text id="7:765" name="Locations" x="0" y="132" width="68" height="21" />
+          <text id="7:766" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="7:767" name="Visit us" x="713.3333740234375" y="0" width="147" height="153">
+          <text id="7:768" name="VISIT US" x="0" y="0" width="56" height="21" />
+          <text id="7:769" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="7:770" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="7:771" name="Mon–Fri  7am–9pm" x="0" y="99" width="133" height="21" />
+          <text id="7:772" name="Sat–Sun  8am–10pm" x="0" y="132" width="142" height="21" />
+        </frame>
+        <frame id="7:773" name="Say hello" x="1064" y="0" width="216" height="120">
+          <text id="7:774" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="7:775" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="7:776" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="7:777" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+        </frame>
+      </frame>
+      <frame id="7:778" name="Legal links" x="80" y="290" width="1280" height="21">
+        <text id="7:779" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="7:780" name="Privacy Policy    Terms &amp; Conditions    Acce" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2828" name="Prototype • Product card — Plant-based — The garden burger [7:727]" x="80" y="680" width="302" height="439" />
+    <instance id="7:2830" name="Prototype • Product card — Plant-based — The house burger [7:728]" x="406" y="680" width="302" height="439" />
+    <instance id="7:2832" name="Prototype • Product card — House favorite — Burrata &amp; basil pizza [7:729]" x="732" y="680" width="302" height="439" />
+    <instance id="7:2834" name="Prototype • Product card — House favorite — The basil classic [7:730]" x="1058" y="680" width="302" height="439" />
+    <instance id="7:2836" name="Prototype • Product card — Small batch — Pistachio daydream [7:736]" x="80" y="1284" width="302" height="439" />
+    <instance id="7:2838" name="Prototype • Product card — Small batch — A little pistachio [7:737]" x="406" y="1284" width="302" height="439" />
+    <instance id="7:2840" name="Prototype • Product card — Freshly baked — Sunday morning bun [7:738]" x="732" y="1284" width="302" height="439" />
+    <instance id="7:2842" name="Prototype • Product card — Freshly baked — Coffee &amp; a bun [7:739]" x="1058" y="1284" width="302" height="439" />
+    <instance id="7:2844" name="Prototype • Product card — Freshly baked — The slow morning [7:745]" x="80" y="1888" width="302" height="439" />
+    <instance id="7:2846" name="Prototype • Product card — Freshly baked — Cinnamon share box [7:746]" x="406" y="1888" width="302" height="439" />
+    <instance id="7:2848" name="Prototype • Product card — Small batch — Afternoon scoop [7:747]" x="732" y="1888" width="302" height="439" />
+    <instance id="7:2850" name="Prototype • Product card — Plant-based — Lunch at Gather [7:748]" x="1058" y="1888" width="302" height="439" />
+    <instance id="7:2852" name="Prototype • gather &amp; grain [I7:704;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2854" name="Prototype • Menu [I7:704;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2856" name="Prototype • Offers [I7:704;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2858" name="Prototype • Our Story [I7:704;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2860" name="Prototype • Locations [I7:704;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2862" name="Prototype • Contact [I7:704;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2864" name="Prototype • gather &amp; grain [7:758]" x="80" y="2769" width="238" height="41" />
+    <instance id="7:2866" name="Prototype • Menu [7:762]" x="519.166015625" y="2794.5" width="44" height="36" />
+    <instance id="7:2868" name="Prototype • Offers [7:763]" x="521.166015625" y="2827.5" width="44" height="36" />
+    <instance id="7:2870" name="Prototype • Our Story [7:764]" x="521.666015625" y="2860.5" width="66" height="36" />
+    <instance id="7:2872" name="Prototype • Locations [7:765]" x="521.666015625" y="2893.5" width="68" height="36" />
+    <instance id="7:2874" name="Prototype • Contact [7:766]" x="521.666015625" y="2926.5" width="57" height="36" />
+    <instance id="7:2876" name="Prototype • 123 Market Street [7:769]" x="793.333984375" y="2794.5" width="120" height="36" />
+    <instance id="7:2878" name="Prototype • Brookside, CA 90000 [7:770]" x="793.333984375" y="2827.5" width="147" height="36" />
+    <instance id="7:2880" name="Prototype • hello@gatherandgrain.example [7:775]" x="1144" y="2794.5" width="216" height="36" />
+    <instance id="7:2882" name="Prototype • Order online  ↗ [I7:704;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2884" name="Prototype • Start your order  ↗ [7:712]" x="930" y="310" width="168" height="48" />
+    <instance id="7:2886" name="Prototype • All favorites [7:716]" x="80" y="491" width="124" height="48" />
+    <instance id="7:2888" name="Prototype • Burgers [7:717]" x="216" y="491" width="98" height="48" />
+    <instance id="7:2890" name="Prototype • Pizza [7:718]" x="326" y="491" width="80" height="48" />
+    <instance id="7:2892" name="Prototype • Ice Cream [7:719]" x="418" y="491" width="114" height="48" />
+    <instance id="7:2894" name="Prototype • Café &amp; Bakery [7:720]" x="544" y="491" width="140" height="48" />
+    <instance id="7:2896" name="Prototype • Drinks [7:721]" x="696" y="491" width="88" height="48" />
+    <instance id="7:2898" name="Prototype • Add  + [I7:727;4:182]" x="272" y="1051" width="90" height="48" />
+    <instance id="7:2900" name="Prototype • Add  + [I7:728;4:182]" x="598" y="1051" width="90" height="48" />
+    <instance id="7:2902" name="Prototype • Add  + [I7:729;4:193]" x="924" y="1051" width="90" height="48" />
+    <instance id="7:2904" name="Prototype • Add  + [I7:730;4:193]" x="1250" y="1051" width="90" height="48" />
+    <instance id="7:2906" name="Prototype • Add  + [I7:736;4:204]" x="272" y="1655" width="90" height="48" />
+    <instance id="7:2908" name="Prototype • Add  + [I7:737;4:204]" x="598" y="1655" width="90" height="48" />
+    <instance id="7:2910" name="Prototype • Add  + [I7:738;4:215]" x="924" y="1655" width="90" height="48" />
+    <instance id="7:2912" name="Prototype • Add  + [I7:739;4:215]" x="1250" y="1655" width="90" height="48" />
+    <instance id="7:2914" name="Prototype • Add  + [I7:745;4:215]" x="272" y="2259" width="90" height="48" />
+    <instance id="7:2916" name="Prototype • Add  + [I7:746;4:215]" x="598" y="2259" width="90" height="48" />
+    <instance id="7:2918" name="Prototype • Add  + [I7:747;4:204]" x="924" y="2259" width="90" height="48" />
+    <instance id="7:2920" name="Prototype • Add  + [I7:748;4:182]" x="1250" y="2259" width="90" height="48" />
+    <instance id="7:2922" name="Prototype • Order for pickup  ↗ [7:754]" x="634" y="2609" width="172" height="48" />
+  </frame>
+  <frame id="7:799" name="Menu — Drinks selected" x="21325" y="1192" width="1440" height="3080">
+    <instance id="7:800" name="Navigation" x="0" y="0" width="1440" height="96" />
+    <frame id="7:801" name="Menu hero" x="0" y="96" width="1440" height="371">
+      <text id="7:802" name="FRESHLY MADE. HAPPILY SHARED." x="80" y="64" width="227" height="21" />
+      <frame id="7:803" name="Menu heading and introduction" x="80" y="109" width="1280" height="198">
+        <frame id="7:804" name="Menu title" x="0" y="16" width="770" height="166">
+          <text id="7:805" name="Find your new
+favorite thing." x="0" y="0" width="770" height="166" />
+        </frame>
+        <frame id="7:806" name="Menu introduction" x="850" y="0" width="430" height="198">
+          <text id="7:807" name="From golden buns and stone-baked slices to s" x="0" y="0" width="430" height="81" />
+          <instance id="7:808" name="Button" x="0" y="105" width="168" height="48" />
+          <text id="7:809" name="Pickup from Market Street  •  Open until 9pm" x="0" y="177" width="430" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="7:810" name="Menu filters" x="0" y="467" width="1440" height="96">
+      <frame id="7:811" name="Category filter tabs" x="80" y="24" width="1280" height="48">
+        <instance id="7:812" name="Button" x="0" y="0" width="124" height="48" />
+        <instance id="7:813" name="Button" x="136" y="0" width="98" height="48" />
+        <instance id="7:814" name="Button" x="246" y="0" width="80" height="48" />
+        <instance id="7:815" name="Button" x="338" y="0" width="114" height="48" />
+        <instance id="7:816" name="Button" x="464" y="0" width="140" height="48" />
+        <instance id="7:817" name="Button" x="616" y="0" width="88" height="48" />
+      </frame>
+    </frame>
+    <frame id="7:818" name="Burgers &amp; stone-baked pizza" x="0" y="563" width="1440" height="604">
+      <frame id="7:819" name="Burgers &amp; stone-baked pizza heading" x="80" y="48" width="1280" height="41">
+        <text id="7:820" name="Burgers &amp; stone-baked pizza" x="0" y="0" width="472" height="41" />
+        <text id="7:821" name="BIG CRAVINGS, SORTED." x="1117" y="10" width="163" height="21" />
+      </frame>
+      <frame id="7:822" name="Burgers &amp; stone-baked pizza product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:823" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:824" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:825" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:826" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:827" name="Scoops &amp; sweet things" x="0" y="1167" width="1440" height="604">
+      <frame id="7:828" name="Scoops &amp; sweet things heading" x="80" y="48" width="1280" height="41">
+        <text id="7:829" name="Scoops &amp; sweet things" x="0" y="0" width="363" height="41" />
+        <text id="7:830" name="SMALL BATCH. BIG SMILES." x="1097" y="10" width="183" height="21" />
+      </frame>
+      <frame id="7:831" name="Scoops &amp; sweet things product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:832" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:833" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:834" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:835" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:836" name="Café favorites" x="0" y="1771" width="1440" height="604">
+      <frame id="7:837" name="Café favorites heading" x="80" y="48" width="1280" height="41">
+        <text id="7:838" name="Café favorites" x="0" y="0" width="222" height="41" />
+        <text id="7:839" name="YOUR EVERYDAY RITUAL." x="1113" y="10" width="167" height="21" />
+      </frame>
+      <frame id="7:840" name="Café favorites product grid" x="80" y="117" width="1280" height="439">
+        <instance id="7:841" name="Product card" x="0" y="0" width="302" height="439" />
+        <instance id="7:842" name="Product card" x="326" y="0" width="302" height="439" />
+        <instance id="7:843" name="Product card" x="652" y="0" width="302" height="439" />
+        <instance id="7:844" name="Product card" x="978" y="0" width="302" height="439" />
+      </frame>
+    </frame>
+    <frame id="7:845" name="Dietary and allergen note" x="0" y="2375" width="1440" height="125">
+      <text id="7:846" name="Made for your kind of appetite." x="80" y="32" width="332" height="28" />
+      <text id="7:847" name="Vegetarian and plant-based options are marke" x="80" y="72" width="1280" height="21" />
+    </frame>
+    <frame id="7:848" name="Order call to action" x="0" y="2500" width="1440" height="205">
+      <text id="7:849" name="A good meal is just a few taps away." x="436.5" y="48" width="567" height="41" />
+      <instance id="7:850" name="Button" x="634" y="109" width="172" height="48" />
+    </frame>
+    <frame id="7:851" name="Footer" x="0" y="2705" width="1440" height="375">
+      <frame id="7:852" name="Footer columns" x="80" y="64" width="1280" height="186">
+        <frame id="7:853" name="Brand signature" x="0" y="0" width="238" height="86">
+          <text id="7:854" name="gather &amp; grain" x="0" y="0" width="238" height="41" />
+          <text id="7:855" name="Good food. Better together." x="0" y="65" width="188" height="21" />
+        </frame>
+        <frame id="7:856" name="Explore" x="441.66668701171875" y="0" width="68" height="186">
+          <text id="7:857" name="EXPLORE" x="0" y="0" width="62" height="21" />
+          <text id="7:858" name="Menu" x="0" y="33" width="39" height="21" />
+          <text id="7:859" name="Offers" x="0" y="66" width="43" height="21" />
+          <text id="7:860" name="Our Story" x="0" y="99" width="66" height="21" />
+          <text id="7:861" name="Locations" x="0" y="132" width="68" height="21" />
+          <text id="7:862" name="Contact" x="0" y="165" width="57" height="21" />
+        </frame>
+        <frame id="7:863" name="Visit us" x="713.3333740234375" y="0" width="147" height="153">
+          <text id="7:864" name="VISIT US" x="0" y="0" width="56" height="21" />
+          <text id="7:865" name="123 Market Street" x="0" y="33" width="120" height="21" />
+          <text id="7:866" name="Brookside, CA 90000" x="0" y="66" width="147" height="21" />
+          <text id="7:867" name="Mon–Fri  7am–9pm" x="0" y="99" width="133" height="21" />
+          <text id="7:868" name="Sat–Sun  8am–10pm" x="0" y="132" width="142" height="21" />
+        </frame>
+        <frame id="7:869" name="Say hello" x="1064" y="0" width="216" height="120">
+          <text id="7:870" name="SAY HELLO" x="0" y="0" width="74" height="21" />
+          <text id="7:871" name="hello@gatherandgrain.example" x="0" y="33" width="216" height="21" />
+          <text id="7:872" name="(555) 010-2020" x="0" y="66" width="110" height="21" />
+          <text id="7:873" name="Instagram ↗   Facebook ↗" x="0" y="99" width="171" height="21" />
+        </frame>
+      </frame>
+      <frame id="7:874" name="Legal links" x="80" y="290" width="1280" height="21">
+        <text id="7:875" name="© 2026 Gather &amp; Grain" x="0" y="0" width="156" height="21" />
+        <text id="7:876" name="Privacy Policy    Terms &amp; Conditions    Acce" x="934" y="0" width="346" height="21" />
+      </frame>
+    </frame>
+    <instance id="7:2925" name="Prototype • Product card — Plant-based — The garden burger [7:823]" x="80" y="680" width="302" height="439" />
+    <instance id="7:2927" name="Prototype • Product card — Plant-based — The house burger [7:824]" x="406" y="680" width="302" height="439" />
+    <instance id="7:2929" name="Prototype • Product card — House favorite — Burrata &amp; basil pizza [7:825]" x="732" y="680" width="302" height="439" />
+    <instance id="7:2931" name="Prototype • Product card — House favorite — The basil classic [7:826]" x="1058" y="680" width="302" height="439" />
+    <instance id="7:2933" name="Prototype • Product card — Small batch — Pistachio daydream [7:832]" x="80" y="1284" width="302" height="439" />
+    <instance id="7:2935" name="Prototype • Product card — Small batch — A little pistachio [7:833]" x="406" y="1284" width="302" height="439" />
+    <instance id="7:2937" name="Prototype • Product card — Freshly baked — Sunday morning bun [7:834]" x="732" y="1284" width="302" height="439" />
+    <instance id="7:2939" name="Prototype • Product card — Freshly baked — Coffee &amp; a bun [7:835]" x="1058" y="1284" width="302" height="439" />
+    <instance id="7:2941" name="Prototype • Product card — Freshly baked — The slow morning [7:841]" x="80" y="1888" width="302" height="439" />
+    <instance id="7:2943" name="Prototype • Product card — Freshly baked — Cinnamon share box [7:842]" x="406" y="1888" width="302" height="439" />
+    <instance id="7:2945" name="Prototype • Product card — Small batch — Afternoon scoop [7:843]" x="732" y="1888" width="302" height="439" />
+    <instance id="7:2947" name="Prototype • Product card — Plant-based — Lunch at Gather [7:844]" x="1058" y="1888" width="302" height="439" />
+    <instance id="7:2949" name="Prototype • gather &amp; grain [I7:800;4:238]" x="80" y="30" width="191" height="36" />
+    <instance id="7:2951" name="Prototype • Menu [I7:800;4:240]" x="554.5" y="30" width="44" height="36" />
+    <instance id="7:2953" name="Prototype • Offers [I7:800;4:241]" x="621" y="30" width="44" height="36" />
+    <instance id="7:2955" name="Prototype • Our Story [I7:800;4:242]" x="691.5" y="30" width="63" height="36" />
+    <instance id="7:2957" name="Prototype • Locations [I7:800;4:243]" x="782.5" y="30" width="64" height="36" />
+    <instance id="7:2959" name="Prototype • Contact [I7:800;4:244]" x="874.5" y="30" width="53" height="36" />
+    <instance id="7:2961" name="Prototype • gather &amp; grain [7:854]" x="80" y="2769" width="238" height="41" />
+    <instance id="7:2963" name="Prototype • Menu [7:858]" x="519.166015625" y="2794.5" width="44" height="36" />
+    <instance id="7:2965" name="Prototype • Offers [7:859]" x="521.166015625" y="2827.5" width="44" height="36" />
+    <instance id="7:2967" name="Prototype • Our Story [7:860]" x="521.666015625" y="2860.5" width="66" height="36" />
+    <instance id="7:2969" name="Prototype • Locations [7:861]" x="521.666015625" y="2893.5" width="68" height="36" />
+    <instance id="7:2971" name="Prototype • Contact [7:862]" x="521.666015625" y="2926.5" width="57" height="36" />
+    <instance id="7:2973" name="Prototype • 123 Market Street [7:865]" x="793.333984375" y="2794.5" width="120" height="36" />
+    <instance id="7:2975" name="Prototype • Brookside, CA 90000 [7:866]" x="793.333984375" y="2827.5" width="147" height="36" />
+    <instance id="7:2977" name="Prototype • hello@gatherandgrain.example [7:871]" x="1144" y="2794.5" width="216" height="36" />
+    <instance id="7:2979" name="Prototype • Order online  ↗ [I7:800;4:246]" x="1215" y="24" width="145" height="48" />
+    <instance id="7:2981" name="Prototype • Start your order  ↗ [7:808]" x="930" y="310" width="168" height="48" />
+    <instance id="7:2983" name="Prototype • All favorites [7:812]" x="80" y="491" width="124" height="48" />
+    <instance id="7:2985" name="Prototype • Burgers [7:813]" x="216" y="491" width="98" height="48" />
+    <instance id="7:2987" name="Prototype • Pizza [7:814]" x="326" y="491" width="80" height="48" />
+    <instance id="7:2989" name="Prototype • Ice Cream [7:815]" x="418" y="491" width="114" height="48" />
+    <instance id="7:2991" name="Prototype • Café &amp; Bakery [7:816]" x="544" y="491" width="140" height="48" />
+    <instance id="7:2993" name="Prototype • Drinks [7:817]" x="696" y="491" width="88" height="48" />
+    <instance id="7:2995" name="Prototype • Add  + [I7:823;4:182]" x="272" y="1051" width="90" height="48" />
+    <instance id="7:2997" name="Prototype • Add  + [I7:824;4:182]" x="598" y="1051" width="90" height="48" />
+    <instance id="7:2999" name="Prototype • Add  + [I7:825;4:193]" x="924" y="1051" width="90" height="48" />
+    <instance id="7:3001" name="Prototype • Add  + [I7:826;4:193]" x="1250" y="1051" width="90" height="48" />
+    <instance id="7:3003" name="Prototype • Add  + [I7:832;4:204]" x="272" y="1655" width="90" height="48" />
+    <instance id="7:3005" name="Prototype • Add  + [I7:833;4:204]" x="598" y="1655" width="90" height="48" />
+    <instance id="7:3007" name="Prototype • Add  + [I7:834;4:215]" x="924" y="1655" width="90" height="48" />
+    <instance id="7:3009" name="Prototype • Add  + [I7:835;4:215]" x="1250" y="1655" width="90" height="48" />
+    <instance id="7:3011" name="Prototype • Add  + [I7:841;4:215]" x="272" y="2259" width="90" height="48" />
+    <instance id="7:3013" name="Prototype • Add  + [I7:842;4:215]" x="598" y="2259" width="90" height="48" />
+    <instance id="7:3015" name="Prototype • Add  + [I7:843;4:204]" x="924" y="2259" width="90" height="48" />
+    <instance id="7:3017" name="Prototype • Add  + [I7:844;4:182]" x="1250" y="2259" width="90" height="48" />
+    <instance id="7:3019" name="Prototype • Order for pickup  ↗ [7:850]" x="634" y="2609" width="172" height="48" />
+  </frame>
+  <frame id="7:897" name="Prototype • hover feedback" x="22805" y="1192" width="256" height="44">
+    <symbol id="7:895" name="State=Default" x="16" y="16" width="100" height="44" />
+    <symbol id="7:896" name="State=Hover" x="140" y="16" width="100" height="44" />
+  </frame>
+  <frame id="7:900" name="Confirmation — newsletter" x="23101" y="1192" width="342" height="437">
+    <text id="7:901" name="GATHER &amp; GRAIN" x="28" y="28" width="286" height="21" />
+    <text id="7:902" name="You’re in good company." x="28" y="69" width="286" height="82" />
+    <text id="7:903" name="Thanks for joining Gather notes. You’re on the list for new flavors, local happenings, and lovely little offers." x="28" y="171" width="286" height="108" />
+    <text id="7:904" name="Prototype confirmation — no information is sent." x="28" y="299" width="286" height="42" />
+    <instance id="7:905" name="Button" x="28" y="361" width="286" height="48" />
+    <instance id="7:3022" name="Prototype • Done — back to the site [7:905]" x="28" y="361" width="286" height="48" />
+  </frame>
+  <frame id="7:908" name="Confirmation — contact" x="23483" y="1192" width="342" height="410">
+    <text id="7:909" name="GATHER &amp; GRAIN" x="28" y="28" width="286" height="21" />
+    <text id="7:910" name="Thanks for your note." x="28" y="69" width="286" height="82" />
+    <text id="7:911" name="Your message has been received. Our small team usually replies within two business days." x="28" y="171" width="286" height="81" />
+    <text id="7:912" name="Prototype confirmation — no information is sent." x="28" y="272" width="286" height="42" />
+    <instance id="7:913" name="Button" x="28" y="334" width="286" height="48" />
+    <instance id="7:3024" name="Prototype • Done — back to the site [7:913]" x="28" y="334" width="286" height="48" />
+  </frame>
+  <frame id="7:916" name="Confirmation — catering" x="23865" y="1192" width="342" height="464">
+    <text id="7:917" name="GATHER &amp; GRAIN" x="28" y="28" width="286" height="21" />
+    <text id="7:918" name="Let’s make it a gathering." x="28" y="69" width="286" height="82" />
+    <text id="7:919" name="Your catering inquiry has been received. Our team will be in touch within two business days to discuss availability. This is not an order confirmation." x="28" y="171" width="286" height="135" />
+    <text id="7:920" name="Prototype confirmation — no information is sent." x="28" y="326" width="286" height="42" />
+    <instance id="7:921" name="Button" x="28" y="388" width="286" height="48" />
+    <instance id="7:3026" name="Prototype • Done — back to the site [7:921]" x="28" y="388" width="286" height="48" />
+  </frame>
+  <frame id="7:924" name="Confirmation — added" x="24247" y="1192" width="342" height="437">
+    <text id="7:925" name="GATHER &amp; GRAIN" x="28" y="28" width="286" height="21" />
+    <text id="7:926" name="Added to your order." x="28" y="69" width="286" height="82" />
+    <text id="7:927" name="Your favorite is added for this prototype journey. Keep browsing the menu or find a location for pickup." x="28" y="171" width="286" height="108" />
+    <text id="7:928" name="Prototype confirmation — no information is sent." x="28" y="299" width="286" height="42" />
+    <instance id="7:929" name="Button" x="28" y="361" width="286" height="48" />
+    <instance id="7:3028" name="Prototype • Keep browsing [7:929]" x="28" y="361" width="286" height="48" />
+  </frame>
+  <frame id="7:932" name="Location detail — Market Street" x="24629" y="1192" width="342" height="619">
+    <text id="7:933" name="LOCATION DETAILS" x="28" y="28" width="286" height="21" />
+    <text id="7:934" name="Market Street" x="28" y="69" width="286" height="41" />
+    <text id="7:935" name="123 Market Street Brookside, CA 90000" x="28" y="130" width="286" height="54" />
+    <text id="7:936" name="Mon–Fri 7am–9pm Sat–Sun 8am–10pm" x="28" y="204" width="286" height="42" />
+    <frame id="7:937" name="Frame" x="28" y="266" width="286" height="189">
+      <text id="7:938" name="Map placeholder" x="20" y="32" width="246" height="28" />
+      <text id="7:939" name="Directions to Market Street would open here. This is a prototype, not a live map." x="20" y="76" width="246" height="81" />
+    </frame>
+    <instance id="7:940" name="Button" x="28" y="475" width="286" height="48" />
+    <instance id="7:943" name="Button" x="28" y="543" width="286" height="48" />
+    <instance id="7:3030" name="Prototype • Back to locations [7:940]" x="28" y="475" width="286" height="48" />
+    <instance id="7:3032" name="Prototype • Return to Home [7:943]" x="28" y="543" width="286" height="48" />
+  </frame>
+  <frame id="7:946" name="Location detail — North Park" x="25011" y="1192" width="342" height="619">
+    <text id="7:947" name="LOCATION DETAILS" x="28" y="28" width="286" height="21" />
+    <text id="7:948" name="North Park" x="28" y="69" width="286" height="41" />
+    <text id="7:949" name="48 Garden Lane Brookside, CA 90001" x="28" y="130" width="286" height="54" />
+    <text id="7:950" name="Mon–Fri 7am–8pm Sat–Sun 8am–9pm" x="28" y="204" width="286" height="42" />
+    <frame id="7:951" name="Frame" x="28" y="266" width="286" height="189">
+      <text id="7:952" name="Map placeholder" x="20" y="32" width="246" height="28" />
+      <text id="7:953" name="Directions to North Park would open here. This is a prototype, not a live map." x="20" y="76" width="246" height="81" />
+    </frame>
+    <instance id="7:954" name="Button" x="28" y="475" width="286" height="48" />
+    <instance id="7:957" name="Button" x="28" y="543" width="286" height="48" />
+    <instance id="7:3034" name="Prototype • Back to locations [7:954]" x="28" y="475" width="286" height="48" />
+    <instance id="7:3036" name="Prototype • Return to Home [7:957]" x="28" y="543" width="286" height="48" />
+  </frame>
+  <frame id="7:960" name="Location detail — Riverside" x="25393" y="1192" width="342" height="619">
+    <text id="7:961" name="LOCATION DETAILS" x="28" y="28" width="286" height="21" />
+    <text id="7:962" name="Riverside" x="28" y="69" width="286" height="41" />
+    <text id="7:963" name="210 River Road Brookside, CA 90002" x="28" y="130" width="286" height="54" />
+    <text id="7:964" name="Mon–Fri 8am–9pm Sat–Sun 8am–10pm" x="28" y="204" width="286" height="42" />
+    <frame id="7:965" name="Frame" x="28" y="266" width="286" height="189">
+      <text id="7:966" name="Map placeholder" x="20" y="32" width="246" height="28" />
+      <text id="7:967" name="Directions to Riverside would open here. This is a prototype, not a live map." x="20" y="76" width="246" height="81" />
+    </frame>
+    <instance id="7:968" name="Button" x="28" y="475" width="286" height="48" />
+    <instance id="7:971" name="Button" x="28" y="543" width="286" height="48" />
+    <instance id="7:3038" name="Prototype • Back to locations [7:968]" x="28" y="475" width="286" height="48" />
+    <instance id="7:3040" name="Prototype • Return to Home [7:971]" x="28" y="543" width="286" height="48" />
+  </frame>
+  <frame id="7:974" name="Mobile — navigation overlay" x="25775" y="1192" width="342" height="690">
+    <text id="7:975" name="gather &amp; grain" x="28" y="28" width="286" height="28" />
+    <instance id="7:976" name="Button" x="28" y="76" width="286" height="48" />
+    <instance id="7:979" name="Button" x="28" y="144" width="286" height="48" />
+    <instance id="7:982" name="Button" x="28" y="212" width="286" height="48" />
+    <instance id="7:985" name="Button" x="28" y="280" width="286" height="48" />
+    <instance id="7:988" name="Button" x="28" y="348" width="286" height="48" />
+    <instance id="7:991" name="Button" x="28" y="416" width="286" height="48" />
+    <instance id="7:994" name="Button" x="28" y="484" width="286" height="48" />
+    <instance id="7:997" name="Button" x="28" y="552" width="286" height="48" />
+    <text id="7:1000" name="Menu links open the matching existing pages." x="28" y="620" width="286" height="42" />
+    <instance id="7:3042" name="Prototype • Close menu [7:976]" x="28" y="76" width="286" height="48" />
+    <instance id="7:3044" name="Prototype • Home [7:979]" x="28" y="144" width="286" height="48" />
+    <instance id="7:3046" name="Prototype • Menu [7:982]" x="28" y="212" width="286" height="48" />
+    <instance id="7:3048" name="Prototype • Offers [7:985]" x="28" y="280" width="286" height="48" />
+    <instance id="7:3050" name="Prototype • Locations [7:988]" x="28" y="348" width="286" height="48" />
+    <instance id="7:3052" name="Prototype • Our Story [7:991]" x="28" y="416" width="286" height="48" />
+    <instance id="7:3054" name="Prototype • Contact [7:994]" x="28" y="484" width="286" height="48" />
+    <instance id="7:3056" name="Prototype • Order Online [7:997]" x="28" y="552" width="286" height="48" />
+  </frame>
+</canvas>
